@@ -25,7 +25,7 @@ export default function LeadConversionSection({
         fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
       }`}
     >
-      <div className="mx-auto grid w-full max-w-[1200px] grid-cols-[1fr_1.05fr] items-start gap-12 max-lg:grid-cols-1 max-lg:gap-8">
+      <div className="mx-auto grid w-full max-w-[1280px] grid-cols-[1fr_1.05fr] items-start gap-12 max-lg:grid-cols-1 max-lg:gap-8">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
             <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">

@@ -40,7 +40,7 @@ export default function TestimonialsSection({
         fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
       }`}
     >
-      <div className="mx-auto w-full max-w-[1200px]">
+      <div className="mx-auto w-full max-w-[1280px]">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#eef5fc] px-2.5 py-1">

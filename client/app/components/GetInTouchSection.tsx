@@ -130,7 +130,7 @@ export default function GetInTouchSection({
         fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
       }`}
     >
-      <div className="relative mx-auto w-full max-w-[1200px] overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_10%_95%,rgba(39,179,134,0.22),transparent_40%),linear-gradient(145deg,#123969_0%,#0f2f58_55%,#0b2343_100%)] px-[clamp(18px,4vw,52px)] py-[clamp(28px,5svh,56px)] text-white shadow-[0_20px_48px_rgba(11,35,67,0.22)] sm:rounded-[28px]">
+      <div className="relative mx-auto w-full max-w-[1280px] overflow-hidden rounded-[22px] bg-[radial-gradient(circle_at_10%_95%,rgba(39,179,134,0.22),transparent_40%),linear-gradient(145deg,#123969_0%,#0f2f58_55%,#0b2343_100%)] px-[clamp(18px,4vw,52px)] py-[clamp(28px,5svh,56px)] text-white shadow-[0_20px_48px_rgba(11,35,67,0.22)] sm:rounded-[28px]">
         <div
           aria-hidden="true"
           className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:32px_32px]"
