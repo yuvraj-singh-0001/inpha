@@ -54,7 +54,7 @@ export default function TestimonialsSection({
 
             <h2
               id={`${id}-heading`}
-              className="mb-1.5 mt-3.5 font-serif text-[clamp(32px,4vw,50px)] font-bold leading-[1.08] tracking-[-0.03em] text-[#123c6d]"
+              className="mb-1.5 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.1] tracking-[-0.025em] text-[#123c6d]"
             >
               What schools, parents
               <br />

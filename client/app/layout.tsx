@@ -16,17 +16,17 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "School Support, Student Programs, App, Web & Creative Services | INPHA",
+    default: "School Support, Summer Camps, App & Website Development Company | INPHA",
     template: "%s | INPHA",
   },
   description:
-    "INPHA provides school policy development, teacher training, campus setup, summer and winter camps, workshops, app development, web development, video editing, graphic design, logo design and social media campaign management.",
+    "INPHA is an education & technology partner offering school policy development, teacher training, campus setup, summer camps, winter camps, workshops, app development, website development, video editing, graphic design, logo design and social media management.",
   openGraph: {
     type: "website",
     siteName: "INPHA",
-    title: "School Support, Student Programs, App, Web & Creative Services | INPHA",
+    title: "School Support, Summer Camps, App & Website Development Company | INPHA",
     description:
-      "Practical support for schools and students, with app, web, design and social media services for growing businesses.",
+      "School support, student summer & winter camps, and custom app & website development services under one roof.",
     url: SITE_URL,
     locale: "en_IN",
   },

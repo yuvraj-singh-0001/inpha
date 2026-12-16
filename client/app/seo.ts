@@ -43,11 +43,26 @@ export function pageMetadata(slug: keyof typeof pages | string): Metadata {
 
 export const organizationJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Organization",
+  "@type": ["Organization", "ProfessionalService"],
   name: "INPHA",
   url: SITE_URL,
   description:
-    "INPHA provides school support services, teacher training, student camps and workshops, along with app development, web development, video editing, graphic design, logo design and social media campaign management.",
+    "INPHA is a school support, student summer and winter camp, and app and website development company providing school policy development, teacher training, campus setup, custom app development, responsive website development, video editing, graphic design, logo design and social media campaign management.",
+  knowsAbout: [
+    "School Policy Development",
+    "Teacher Training",
+    "School Campus & Environment Setup",
+    "Summer Camp",
+    "Winter Camp",
+    "Specialized Workshops & Awareness Sessions",
+    "App Development",
+    "Website Development Company",
+    "Web Development",
+    "Video Editing",
+    "Graphic Design",
+    "Logo Design",
+    "Social Media Template Design & Campaign Management",
+  ],
 };
 
 export const websiteJsonLd = {

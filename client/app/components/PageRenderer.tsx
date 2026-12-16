@@ -4,7 +4,6 @@ import EnquiryForm from "./EnquiryForm";
 import ExploreServicesSection from "./ExploreServicesSection";
 import GetInTouchSection from "./GetInTouchSection";
 import Hero from "./Hero";
-import LeadConversionSection from "./LeadConversionSection";
 import SchoolCareSpotlightSection from "./SchoolCareSpotlightSection";
 import ServicesOverviewSection from "./ServicesOverviewSection";
 import TestimonialsSection from "./TestimonialsSection";
@@ -114,15 +113,8 @@ export function LandingPage() {
     />
     <SchoolCareSpotlightSection badgeNumber="04" />
     <WhyChooseSection badgeNumber="05" fullScreen={true} />
-    <LeadConversionSection
-      badgeNumber="06"
-      badgeLabel="FREE CONSULTATION"
-      heading="Ready to turn your goal into a clear plan?"
-      subheading="Tell us what you need—whether for a school, student program, or business digital presence—and get a direct response from the INPHA team."
-      fullScreen={true}
-    />
-    <TestimonialsSection badgeNumber="07" showFilter={true} fullScreen={true} />
-    <BlogPreviewSection badgeNumber="08" fullScreen={true} />
+    <TestimonialsSection badgeNumber="06" showFilter={true} fullScreen={true} />
+    <BlogPreviewSection badgeNumber="07" fullScreen={true} />
     <GetInTouchSection fullScreen={true} />
   </>;
 }

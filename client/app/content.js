@@ -1,11 +1,11 @@
 export const pages = {
   home: {
-    title: "School Support, Student Programs, App, Web & Creative Services",
-    description: "INPHA provides school policy development, teacher training, campus setup, summer and winter camps, workshops, app development, web development, video editing, graphic design, logo design and social media campaign management.",
+    title: "School Support, Summer Camps, App & Website Development Company",
+    description: "INPHA is a school support, student summer & winter camp, and app & website development company offering school policy development, teacher training, campus setup, custom apps, websites, video editing, graphic design, logo design and social media campaigns.",
     sections: [
       ["School Care", "Practical support for schools, teachers and learning environments."],
-      ["Student Programs", "Purposeful programs that help children discover, learn and grow."],
-      ["Tech Solutions", "Apps, websites, creative design and digital growth for organizations."],
+      ["Student Programs", "Purposeful summer camps, winter camps and workshops for students."],
+      ["Tech Solutions", "Custom app development, website development, creative design and social media for businesses."],
     ],
   },
   about: {
@@ -29,14 +29,14 @@ export const pages = {
     sections: [["Explore", "Hands-on activities for curiosity and confidence."], ["Create", "Creative sessions that encourage expression and collaboration."], ["Grow", "Programs shaped around each child's development."]],
   },
   tech: {
-    title: "App Development, Web Development & Creative Digital Services",
-    description: "Plan and build custom mobile apps, responsive websites, video editing, graphic design, logo design and social media campaigns for businesses and schools.",
-    sections: [["Digital products", "Plan and build reliable digital experiences."], ["Web presence", "Websites that communicate clearly and work everywhere."], ["Creative technology", "Design and media that support your goals."]],
+    title: "App Development & Website Development Company | Tech Solutions",
+    description: "Partner with INPHA as your app development and website development company—building custom mobile apps, fast responsive websites, video editing, graphic design, logo design and social media campaigns.",
+    sections: [["Digital products", "Plan and build reliable mobile and web applications."], ["Web presence", "Responsive websites engineered for speed and search visibility."], ["Creative technology", "Video, graphic design, logo design and social media support."]],
   },
   appweb: {
-    title: "App Development & Web Development Services",
-    description: "Custom mobile app development, responsive business websites, school portals and web applications planned around your users and goals.",
-    sections: [["Discover", "Understand the problem before writing the solution."], ["Build", "Create responsive, maintainable and accessible products."], ["Improve", "Measure, learn and keep making the experience better."]],
+    title: "App Development & Website Development Company for Businesses & Schools",
+    description: "Custom mobile app development, responsive website development, business portals and web applications built by INPHA around your users and growth goals.",
+    sections: [["Discover", "Understand the problem before writing the solution."], ["Build", "Create responsive, maintainable and SEO-ready websites and apps."], ["Improve", "Measure, learn and keep making the experience better."]],
   },
   creative: {
     title: "Video Editing, Graphic Design & Logo Design Services",
