@@ -32,7 +32,7 @@ export default function SiteHeader() {
   }, []);
 
   return (
-    <div className="sticky top-2 z-50 mx-auto w-full max-w-[1240px] px-[clamp(14px,3.5vw,28px)] pt-2">
+    <div className="sticky top-1.5 z-50 mx-auto w-full max-w-[1240px] px-[clamp(14px,3.5vw,28px)] pt-1.5">
       <header className="relative rounded-[20px] border border-[#dce8f2]/90 bg-white/95 px-4 py-2.5 shadow-[0_8px_26px_rgba(39,77,112,0.12)] backdrop-blur-md sm:px-5 sm:py-3">
         <div className="flex items-center justify-between gap-3 xl:gap-6">
           <Link

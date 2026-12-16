@@ -6,15 +6,8 @@ const baseButton =
 export default function Hero() {
   return (
     <section className="w-full bg-[#f6f9fc]">
-      <div className="mx-auto grid min-h-[calc(100svh-76px)] max-w-[1200px] grid-cols-1 items-center gap-[clamp(20px,3.5vw,52px)] px-[clamp(16px,4vw,32px)] py-[clamp(20px,4svh,48px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
+      <div className="mx-auto grid min-h-[clamp(420px,68svh,580px)] max-w-[1200px] grid-cols-1 items-center gap-[clamp(20px,3.5vw,52px)] px-[clamp(16px,4vw,32px)] pb-[clamp(28px,4.5svh,48px)] pt-[clamp(10px,2svh,22px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
       <div className="min-w-0">
-        <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-[#d6e4f2] bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#4a6a8a] shadow-xs sm:mb-5 sm:text-[11px] sm:tracking-[0.14em]">
-          <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />
-          <span className="truncate">
-            12 Specialized Services · Education &amp; Digital
-          </span>
-        </div>
-
         <h1 className="mb-4 mt-0 max-w-[820px] font-serif text-[clamp(34px,5.2vw,70px)] font-bold leading-[1.02] tracking-[-.035em] text-[#123c6d] sm:mb-[22px]">
           Empowering education.
           <br />
@@ -24,8 +17,9 @@ export default function Hero() {
         </h1>
 
         <p className="max-w-[640px] text-[clamp(15px,1.4vw,19px)] leading-relaxed text-[#587391]">
-          INPHA supports schools and students with policy, teacher training,
-          campus setup and camps—and helps businesses grow through apps,
+          INPHA delivers 12 specialized services across education and
+          digital—supporting schools and students with policy, teacher training,
+          campus setup and camps, and helping businesses grow through apps,
           websites, video, design and social media campaigns.
         </p>
 
