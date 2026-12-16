@@ -6,7 +6,7 @@ const baseButton =
 export default function Hero() {
   return (
     <section className="w-full bg-[#f6f9fc]">
-      <div className="mx-auto grid min-h-[calc(100svh-76px)] max-w-[1440px] grid-cols-1 items-center gap-[clamp(20px,3.5vw,56px)] px-[clamp(16px,4vw,64px)] py-[clamp(20px,4svh,48px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
+      <div className="mx-auto grid min-h-[calc(100svh-76px)] max-w-[1200px] grid-cols-1 items-center gap-[clamp(20px,3.5vw,52px)] px-[clamp(16px,4vw,32px)] py-[clamp(20px,4svh,48px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
       <div className="min-w-0">
         <div className="mb-4 inline-flex max-w-full items-center gap-2 rounded-full border border-[#d6e4f2] bg-white px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-[#4a6a8a] shadow-xs sm:mb-5 sm:text-[11px] sm:tracking-[0.14em]">
           <span className="h-2 w-2 shrink-0 rounded-full bg-emerald-500" />

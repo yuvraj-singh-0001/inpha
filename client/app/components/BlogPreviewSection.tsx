@@ -49,11 +49,11 @@ export default function BlogPreviewSection({
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className={`w-full scroll-mt-20 border-b border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+      className={`w-full scroll-mt-20 border-b border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(16px,4vw,32px)] py-[clamp(28px,5svh,64px)] ${
         fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
       }`}
     >
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto w-full max-w-[1200px]">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">

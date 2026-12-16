@@ -17,11 +17,11 @@ export default function ExploreServicesSection({
 }) {
   return (
     <section
-      className={`w-full scroll-mt-20 border-y border-[#dbe7ef] bg-white px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+      className={`w-full scroll-mt-20 border-y border-[#dbe7ef] bg-white px-[clamp(16px,4vw,32px)] py-[clamp(28px,5svh,64px)] ${
         fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
       }`}
     >
-      <div className="mx-auto w-full max-w-[1440px]">
+      <div className="mx-auto w-full max-w-[1200px]">
         {showBadge && (
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#f1f7fd] px-2.5 py-1">
             <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
