@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import "./globals.css";
 import GoogleAnalytics from "./components/GoogleAnalytics";
@@ -6,6 +6,12 @@ import MobileCtaBar from "./components/MobileCtaBar";
 import SiteHeader from "./components/SiteHeader";
 import SiteFooter from "./components/footer/SiteFooter";
 import { organizationJsonLd, SITE_URL } from "./seo";
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -33,7 +39,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className="scroll-smooth">
-      <body className="m-0 bg-[#f7fafc] pb-16 font-sans text-[#123864] md:pb-0">
+      <body className="m-0 overflow-x-clip bg-[#f7fafc] pb-20 font-sans text-[#123864] md:pb-0">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -41,7 +47,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           }}
         />
         <SiteHeader />
-        <main>{children}</main>
+        <main className="min-w-0 overflow-x-clip">{children}</main>
         <SiteFooter />
         <MobileCtaBar />
         <GoogleAnalytics />

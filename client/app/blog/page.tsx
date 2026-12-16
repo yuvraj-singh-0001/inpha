@@ -20,7 +20,7 @@ export default function BlogPage() {
         }}
       />
 
-      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] to-[#eaf5fb] px-7 pb-16 pt-40 text-center max-md:px-[22px] max-md:pb-12 max-md:pt-[110px]">
+      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] to-[#eaf5fb] px-[clamp(16px,4vw,28px)] pb-[clamp(36px,5svh,64px)] pt-[clamp(32px,5svh,64px)] text-center">
         <nav
           aria-label="Breadcrumb"
           className="mx-auto mb-6 flex max-w-[900px] justify-center gap-2 text-sm text-[#607995]"

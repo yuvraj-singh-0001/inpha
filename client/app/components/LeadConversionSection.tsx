@@ -7,6 +7,7 @@ export default function LeadConversionSection({
   subheading = "Share a few quick details below. Whether you need teacher training, a student camp, a website, an app, or brand creatives, our team will map out clear next steps with you.",
   defaultService,
   redirectOnSuccess = true,
+  fullScreen = false,
 }: {
   badgeNumber?: string;
   badgeLabel?: string;
@@ -14,14 +15,17 @@ export default function LeadConversionSection({
   subheading?: string;
   defaultService?: string;
   redirectOnSuccess?: boolean;
+  fullScreen?: boolean;
 }) {
   return (
     <section
       id="consultation"
       aria-labelledby="consultation-heading"
-      className="w-full border-t border-[#dbe7ef] bg-gradient-to-br from-[#f6fafe] via-[#eef5fc] to-[#fffaf0] px-[clamp(22px,5vw,76px)] py-[clamp(56px,6vw,88px)]"
+      className={`w-full scroll-mt-20 border-t border-[#dbe7ef] bg-gradient-to-br from-[#f6fafe] via-[#eef5fc] to-[#fffaf0] px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+        fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
+      }`}
     >
-      <div className="mx-auto grid max-w-[1240px] grid-cols-[1fr_1.05fr] items-start gap-12 max-lg:grid-cols-1 max-lg:gap-8">
+      <div className="mx-auto grid w-full max-w-[1440px] grid-cols-[1fr_1.05fr] items-start gap-12 max-lg:grid-cols-1 max-lg:gap-8">
         <div>
           <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
             <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">

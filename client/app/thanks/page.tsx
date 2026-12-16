@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 
 export default function ThanksPage() {
   return (
-    <section className="mx-auto max-w-[920px] px-7 pb-24 pt-44 text-center max-md:px-[22px] max-md:pt-32">
+    <section className="mx-auto max-w-[920px] px-[clamp(16px,4vw,28px)] pb-[clamp(48px,8svh,96px)] pt-[clamp(40px,7svh,80px)] text-center">
       <div className="mx-auto mb-6 flex h-16 w-16 items-center justify-center rounded-full bg-emerald-100 text-3xl font-bold text-emerald-700">
         ✓
       </div>

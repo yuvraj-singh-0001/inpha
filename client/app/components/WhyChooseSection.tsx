@@ -118,18 +118,22 @@ const stats = [
 export default function WhyChooseSection({
   badgeNumber = "05",
   id = "why-choose-inpha",
+  fullScreen = false,
 }: {
   badgeNumber?: string;
   id?: string;
+  fullScreen?: boolean;
 }) {
   return (
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className="w-full border-b border-[#dbe7ef] bg-[#f4f8fc] px-[clamp(22px,5vw,76px)] py-[clamp(56px,6vw,88px)]"
+      className={`w-full scroll-mt-20 border-b border-[#dbe7ef] bg-[#f4f8fc] px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+        fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
+      }`}
     >
-      <div className="mx-auto max-w-[1240px]">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <div className="mx-auto w-full max-w-[1440px]">
+        <div className="mb-7 flex flex-wrap items-end justify-between gap-4 sm:mb-8">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
               <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
@@ -160,13 +164,13 @@ export default function WhyChooseSection({
           </Link>
         </div>
 
-        <div className="grid grid-cols-4 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {commitments.map((item) => (
             <article
               key={item.title}
-              className="rounded-[20px] border border-[#e3edf5] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:border-[#c3d9ec]"
+              className="rounded-[20px] border border-[#e3edf5] bg-white p-5 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:border-[#c3d9ec] sm:p-6"
             >
-              <div className="mb-5 flex h-10 w-10 items-center justify-center rounded-xl bg-[#edf4fb] text-[#2e79bd]">
+              <div className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-[#edf4fb] text-[#2e79bd]">
                 {item.icon}
               </div>
               <h3 className="m-0 font-serif text-[20px] font-bold leading-snug text-[#123c6d]">
@@ -179,7 +183,7 @@ export default function WhyChooseSection({
           ))}
         </div>
 
-        <div className="mt-6 rounded-[20px] border border-dashed border-[#e5c17d] bg-gradient-to-r from-[#fffdf7] to-[#fff8e7] px-8 py-7 max-sm:px-5">
+        <div className="mt-5 rounded-[20px] border border-dashed border-[#e5c17d] bg-gradient-to-r from-[#fffdf7] to-[#fff8e7] px-5 py-5 sm:px-8 sm:py-6">
           <div className="grid grid-cols-3 divide-x divide-[#ebd8b2] max-md:grid-cols-1 max-md:divide-x-0 max-md:divide-y">
             {stats.map((stat, idx) => (
               <div

@@ -30,9 +30,11 @@ function ArticlePlaceholderIcon() {
 export default function BlogPreviewSection({
   badgeNumber = "08",
   id = "blog-preview",
+  fullScreen = false,
 }: {
   badgeNumber?: string;
   id?: string;
+  fullScreen?: boolean;
 }) {
   const [selectedCategory, setSelectedCategory] = useState<"All" | BlogCategory>(
     "All"
@@ -47,9 +49,11 @@ export default function BlogPreviewSection({
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className="w-full border-b border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(22px,5vw,76px)] py-[clamp(56px,6vw,88px)]"
+      className={`w-full scroll-mt-20 border-b border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+        fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
+      }`}
     >
-      <div className="mx-auto max-w-[1240px]">
+      <div className="mx-auto w-full max-w-[1440px]">
         <div className="mb-8 flex flex-wrap items-end justify-between gap-6">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
@@ -106,14 +110,14 @@ export default function BlogPreviewSection({
           })}
         </div>
 
-        <div className="grid grid-cols-3 gap-6 max-lg:grid-cols-1">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3 lg:gap-6">
           {filtered.map((article) => (
             <article key={article.slug} className="group flex flex-col">
               <Link
                 href={`/blog/${article.slug}`}
                 className="flex flex-1 flex-col rounded-[22px] border border-[#e3edf5] bg-white p-3.5 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:border-[#b7d0e6] hover:shadow-[0_14px_34px_rgba(32,82,125,0.1)]"
               >
-                <div className="relative flex min-h-[195px] items-center justify-center overflow-hidden rounded-[16px] bg-gradient-to-br from-[#eef5fc] via-[#dfebf7] to-[#c7dbf0]">
+                <div className="relative flex min-h-[clamp(145px,21svh,185px)] items-center justify-center overflow-hidden rounded-[16px] bg-gradient-to-br from-[#eef5fc] via-[#dfebf7] to-[#c7dbf0]">
                   <ArticlePlaceholderIcon />
                   <span className="absolute bottom-3 left-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.1em] text-[#4a6a8a] shadow-xs">
                     <span className="h-1.5 w-1.5 rounded-full bg-[#ffad13]" />

@@ -30,16 +30,16 @@ export default function SiteFooter() {
   const workingHours = process.env.NEXT_PUBLIC_WORKING_HOURS || "";
 
   return (
-    <footer className="bg-[#f4f8fc] px-[clamp(16px,3.5vw,44px)] pb-5 pt-0">
-      <div className="relative mx-auto max-w-[1320px] overflow-hidden rounded-[28px] bg-[radial-gradient(circle_at_90%_10%,rgba(46,121,189,0.22),transparent_42%),linear-gradient(155deg,#0f2d55_0%,#0b2242_60%,#091b35_100%)] px-[clamp(24px,4.5vw,56px)] pt-12 text-[#eaf2f8] shadow-[0_20px_48px_rgba(11,35,67,0.18)]">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-6 right-8 select-none font-serif text-[clamp(86px,13vw,170px)] font-bold leading-none tracking-[0.04em] text-white/[0.04]"
-        >
-          INPHA
-        </div>
+    <footer className="relative w-full overflow-hidden bg-[radial-gradient(circle_at_90%_10%,rgba(46,121,189,0.22),transparent_42%),linear-gradient(155deg,#0f2d55_0%,#0b2242_60%,#091b35_100%)] px-[clamp(16px,4vw,64px)] pt-[clamp(36px,5svh,56px)] text-[#eaf2f8]">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-6 right-[clamp(16px,4vw,64px)] select-none font-serif text-[clamp(76px,13vw,180px)] font-bold leading-none tracking-[0.04em] text-white/[0.04]"
+      >
+        INPHA
+      </div>
 
-        <div className="relative z-10 grid gap-x-8 gap-y-10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.45fr_0.9fr_1.05fr_1.1fr]">
+      <div className="relative z-10 mx-auto w-full max-w-[1440px]">
+        <div className="grid gap-x-8 gap-y-10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.45fr_0.9fr_1.05fr_1.1fr]">
           <div className="sm:col-span-2 lg:col-span-1">
             <Link
               className="inline-flex items-center gap-3"
@@ -141,7 +141,7 @@ export default function SiteFooter() {
           </div>
         </div>
 
-        <div className="relative z-10 flex min-h-[64px] items-center justify-between border-t border-white/10 text-[#9db7d1] max-sm:flex-col max-sm:items-start max-sm:justify-center max-sm:gap-2.5 max-sm:py-4">
+        <div className="flex min-h-[64px] items-center justify-between border-t border-white/10 text-[#9db7d1] max-sm:flex-col max-sm:items-start max-sm:justify-center max-sm:gap-2.5 max-sm:py-4">
           <small className="text-xs">
             © {new Date().getFullYear()} INPHA · All rights reserved
           </small>

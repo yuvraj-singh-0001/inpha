@@ -57,7 +57,7 @@ function ServiceRow({
   return (
     <li className="border-b border-[#e8eff6] last:border-b-0">
       <Link
-        className="group -mx-2.5 flex items-center justify-between gap-3 rounded-xl px-2.5 py-3.5 transition-colors hover:bg-[#f6fafe] focus-visible:bg-[#f6fafe] focus-visible:outline-none"
+        className="group -mx-2.5 flex items-center justify-between gap-3 rounded-xl px-2.5 py-2.5 transition-colors hover:bg-[#f6fafe] focus-visible:bg-[#f6fafe] focus-visible:outline-none sm:py-3"
         href={href}
       >
         <span className="flex items-center gap-3.5">
@@ -87,6 +87,7 @@ export default function ServicesOverviewSection({
   showAllServicesButton = true,
   linkToAnchorOnly = false,
   id = "services-overview",
+  fullScreen = false,
 }: {
   badgeNumber?: string;
   badgeLabel?: string;
@@ -95,6 +96,7 @@ export default function ServicesOverviewSection({
   showAllServicesButton?: boolean;
   linkToAnchorOnly?: boolean;
   id?: string;
+  fullScreen?: boolean;
 }) {
   const schoolLine = serviceLines["school-student"];
   const techLine = serviceLines["tech-creative"];
@@ -103,10 +105,12 @@ export default function ServicesOverviewSection({
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className="w-full border-t border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(22px,5vw,76px)] pb-10 pt-[clamp(56px,6vw,84px)]"
+      className={`w-full scroll-mt-20 border-t border-[#dbe7ef] bg-[#f1f7fd] px-[clamp(16px,4vw,64px)] pb-[clamp(28px,4.5svh,52px)] pt-[clamp(28px,5svh,60px)] ${
+        fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
+      }`}
     >
-      <div className="mx-auto max-w-[1240px]">
-        <div className="mb-10 flex flex-wrap items-end justify-between gap-6">
+      <div className="mx-auto w-full max-w-[1440px]">
+        <div className="mb-7 flex flex-wrap items-end justify-between gap-4 sm:mb-8">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
               <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
@@ -136,25 +140,33 @@ export default function ServicesOverviewSection({
           )}
         </div>
 
-        <div className="grid grid-cols-2 items-stretch gap-6 max-lg:grid-cols-1">
-          <article className="rounded-[24px] border border-[#e3edf5] bg-white p-8 shadow-[0_12px_34px_rgba(32,82,125,0.06)] max-sm:p-6">
-            <div className="mb-6 flex items-center gap-3.5">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] bg-[#edf4fb] text-[#337ab7]">
-                <GraduationCapIcon />
+        <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2 lg:gap-7">
+          <article className="rounded-[24px] border border-[#dce8f3] bg-white p-6 shadow-[0_14px_36px_rgba(32,82,125,0.06)] transition hover:border-[#bfd6ea] sm:p-8">
+            <div className="mb-5 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] bg-[#edf4fb] text-[#337ab7]">
+                  <GraduationCapIcon />
+                </div>
+                <div>
+                  <h3 className="m-0 font-serif text-[22px] font-bold leading-tight text-[#123c6d]">
+                    <Link
+                      href={schoolLine.hubHref}
+                      className="transition-colors hover:text-[#1d5a96]"
+                    >
+                      {schoolLine.title}
+                    </Link>
+                  </h3>
+                  <p className="m-0 mt-0.5 text-[13px] text-[#607995]">
+                    {schoolLine.subtitle}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="m-0 font-serif text-[22px] font-bold leading-tight text-[#123c6d]">
-                  <Link
-                    href={schoolLine.hubHref}
-                    className="transition-colors hover:text-[#1d5a96]"
-                  >
-                    {schoolLine.title}
-                  </Link>
-                </h3>
-                <p className="m-0 mt-0.5 text-[13px] text-[#607995]">
-                  {schoolLine.subtitle}
-                </p>
-              </div>
+              <Link
+                href={schoolLine.hubHref}
+                className="hidden shrink-0 rounded-full border border-[#dce8f3] bg-[#f7fbfe] px-3 py-1 text-[11px] font-bold text-[#1d5a96] transition hover:border-[#ffad13] sm:inline-flex"
+              >
+                6 services →
+              </Link>
             </div>
 
             <ul className="m-0 list-none p-0">
@@ -168,24 +180,32 @@ export default function ServicesOverviewSection({
             </ul>
           </article>
 
-          <article className="rounded-[24px] border border-[#e3edf5] bg-white p-8 shadow-[0_12px_34px_rgba(32,82,125,0.06)] max-sm:p-6">
-            <div className="mb-6 flex items-center gap-3.5">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] bg-gradient-to-br from-[#ffbe33] to-[#f59e0b] text-[#143a66] shadow-[0_8px_18px_rgba(245,158,11,0.32)]">
-                <MonitorIcon />
+          <article className="rounded-[24px] border border-[#dce8f3] bg-white p-6 shadow-[0_14px_36px_rgba(32,82,125,0.06)] transition hover:border-[#bfd6ea] sm:p-8">
+            <div className="mb-5 flex items-center justify-between gap-3">
+              <div className="flex items-center gap-3.5">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-[12px] bg-gradient-to-br from-[#ffbe33] to-[#f59e0b] text-[#143a66] shadow-[0_8px_18px_rgba(245,158,11,0.32)]">
+                  <MonitorIcon />
+                </div>
+                <div>
+                  <h3 className="m-0 font-serif text-[22px] font-bold leading-tight text-[#123c6d]">
+                    <Link
+                      href={techLine.hubHref}
+                      className="transition-colors hover:text-[#1d5a96]"
+                    >
+                      {techLine.title}
+                    </Link>
+                  </h3>
+                  <p className="m-0 mt-0.5 text-[13px] text-[#607995]">
+                    {techLine.subtitle}
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className="m-0 font-serif text-[22px] font-bold leading-tight text-[#123c6d]">
-                  <Link
-                    href={techLine.hubHref}
-                    className="transition-colors hover:text-[#1d5a96]"
-                  >
-                    {techLine.title}
-                  </Link>
-                </h3>
-                <p className="m-0 mt-0.5 text-[13px] text-[#607995]">
-                  {techLine.subtitle}
-                </p>
-              </div>
+              <Link
+                href={techLine.hubHref}
+                className="hidden shrink-0 rounded-full border border-[#f5dca2] bg-[#fffaf0] px-3 py-1 text-[11px] font-bold text-[#b87a08] transition hover:border-[#ffad13] sm:inline-flex"
+              >
+                6 services →
+              </Link>
             </div>
 
             <ul className="m-0 list-none p-0">

@@ -6,16 +6,22 @@ export default function ExploreServicesSection({
   heading = "Explore our services",
   subheading = "Practical support for schools and students, plus technology and creative services for growing businesses.",
   showBadge = true,
+  fullScreen = false,
 }: {
   badgeNumber?: string;
   badgeLabel?: string;
   heading?: string;
   subheading?: string;
   showBadge?: boolean;
+  fullScreen?: boolean;
 }) {
   return (
-    <section className="w-full border-y border-[#dbe7ef] bg-white px-[clamp(24px,5vw,88px)] py-[clamp(56px,6vw,88px)] max-md:px-6 max-md:py-12 max-sm:px-5 max-sm:py-10">
-      <div className="mx-auto max-w-[1600px]">
+    <section
+      className={`w-full scroll-mt-20 border-y border-[#dbe7ef] bg-white px-[clamp(16px,4vw,64px)] py-[clamp(28px,5svh,64px)] ${
+        fullScreen ? "flex min-h-[calc(100svh-76px)] flex-col justify-center" : ""
+      }`}
+    >
+      <div className="mx-auto w-full max-w-[1440px]">
         {showBadge && (
           <div className="mb-3 inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#f1f7fd] px-2.5 py-1">
             <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
@@ -28,16 +34,16 @@ export default function ExploreServicesSection({
         )}
 
         <div className="mb-3">
-          <h2 className="m-0 font-serif text-[clamp(34px,4vw,56px)] font-bold leading-tight tracking-[-.035em] text-[#123c6d]">
+          <h2 className="m-0 font-serif text-[clamp(30px,4vw,54px)] font-bold leading-tight tracking-[-.035em] text-[#123c6d]">
             {heading}
           </h2>
         </div>
-        <p className="mb-[30px] mt-0 max-w-4xl text-base leading-relaxed text-[#587391]">
+        <p className="mb-7 mt-0 max-w-4xl text-[clamp(14px,1.2vw,16px)] leading-relaxed text-[#587391]">
           {subheading}
         </p>
 
-        <div className="grid grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)] items-start gap-[15px] max-md:grid-cols-1">
-          <article className="relative isolate min-h-[355px] overflow-hidden rounded-[18px] bg-gradient-to-br from-[#2875bb] to-[#174c84] px-8 pb-[30px] pt-10 text-white shadow-[0_12px_24px_rgba(17,44,72,0.12)] max-sm:min-h-[315px] max-sm:px-[22px] max-sm:pb-6 max-sm:pt-7 before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] before:bg-[size:29px_29px]">
+        <div className="grid grid-cols-1 items-start gap-4 lg:grid-cols-[minmax(0,1.35fr)_minmax(0,1fr)]">
+          <article className="relative isolate flex min-h-[clamp(270px,36svh,355px)] flex-col justify-between overflow-hidden rounded-[18px] bg-gradient-to-br from-[#2875bb] to-[#174c84] p-6 text-white shadow-[0_12px_24px_rgba(17,44,72,0.12)] sm:px-8 sm:pb-[30px] sm:pt-10 before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] before:bg-[size:29px_29px]">
             <span className="inline-flex rounded-full border border-white/25 bg-white/15 px-3 py-[7px] text-[10px] font-extrabold uppercase tracking-[.08em]">
               School &amp; student support
             </span>
@@ -74,7 +80,7 @@ export default function ExploreServicesSection({
             </Link>
           </article>
 
-          <article className="relative isolate mt-9 min-h-[355px] overflow-hidden rounded-[18px] bg-gradient-to-br from-[#1c3e67] to-[#102844] px-8 pb-[30px] pt-10 text-white shadow-[0_12px_24px_rgba(17,44,72,0.12)] max-md:mt-0 max-sm:min-h-[315px] max-sm:px-[22px] max-sm:pb-6 max-sm:pt-7 before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] before:bg-[size:29px_29px]">
+          <article className="relative isolate flex min-h-[clamp(270px,36svh,355px)] flex-col justify-between overflow-hidden rounded-[18px] bg-gradient-to-br from-[#1c3e67] to-[#102844] p-6 text-white shadow-[0_12px_24px_rgba(17,44,72,0.12)] sm:px-8 sm:pb-[30px] sm:pt-10 lg:mt-9 before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(rgba(255,255,255,.08)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.08)_1px,transparent_1px)] before:bg-[size:29px_29px]">
             <span className="inline-flex rounded-full border border-white/25 bg-white/15 px-3 py-[7px] text-[10px] font-extrabold uppercase tracking-[.08em]">
               Technology &amp; creative
             </span>

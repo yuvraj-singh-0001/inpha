@@ -176,7 +176,7 @@ export default function ServicesPage() {
         }}
       />
 
-      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] to-[#eaf5fb] px-7 pb-[72px] pt-40 text-center max-md:px-[22px] max-md:pb-[52px] max-md:pt-[110px]">
+      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] to-[#eaf5fb] px-[clamp(16px,4vw,28px)] pb-[clamp(40px,6svh,72px)] pt-[clamp(32px,5svh,64px)] text-center">
         <nav
           aria-label="Breadcrumb"
           className="mx-auto mb-7 flex max-w-[900px] justify-center gap-2 text-sm text-[#607995]"
