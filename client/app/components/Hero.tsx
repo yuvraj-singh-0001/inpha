@@ -6,7 +6,7 @@ const baseButton =
 export default function Hero() {
   return (
     <section className="w-full bg-[#f6f9fc]">
-      <div className="mx-auto grid min-h-[clamp(420px,68svh,580px)] max-w-[1200px] grid-cols-1 items-center gap-[clamp(20px,3.5vw,52px)] px-[clamp(16px,4vw,32px)] pb-[clamp(28px,4.5svh,48px)] pt-[clamp(10px,2svh,22px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
+      <div className="mx-auto grid min-h-[calc(100svh-76px)] max-w-[1200px] grid-cols-1 items-center gap-[clamp(24px,4vw,56px)] px-[clamp(20px,5vw,48px)] py-[clamp(28px,5svh,56px)] lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)]">
       <div className="min-w-0">
         <h1 className="mb-4 mt-0 max-w-[820px] font-serif text-[clamp(34px,5.2vw,70px)] font-bold leading-[1.02] tracking-[-.035em] text-[#123c6d] sm:mb-[22px]">
           Empowering education.
