@@ -29,6 +29,104 @@ const hubLabels: Record<(typeof serviceSlugs)[number], string> = {
   social: "Social Media Management",
 };
 
+const serviceGalleryMap: Record<
+  string,
+  Array<{ src: string; alt: string }>
+> = {
+  "school-policy-development": [
+    {
+      src: "/images/school-campus-planning.jpg",
+      alt: "INPHA school policy development planning session with educators",
+    },
+  ],
+  "teacher-training": [
+    {
+      src: "/images/teacher-training-session.jpg",
+      alt: "INPHA teacher training workshop with school faculty",
+    },
+  ],
+  "campus-environment-setup": [
+    {
+      src: "/images/campus-classroom-setup.jpg",
+      alt: "Modern organized school classroom environment setup by INPHA",
+    },
+    {
+      src: "/images/campus-playground-setup.jpg",
+      alt: "Outdoor school campus playground and activity environment setup",
+    },
+  ],
+  "summer-camp": [
+    {
+      src: "/images/camp-summer-cricket.jpg",
+      alt: "Students enjoying outdoor cricket and team activities at INPHA Summer Camp",
+    },
+    {
+      src: "/images/camp-chess-indoor.jpg",
+      alt: "Students focused in indoor chess and mind-sport session at INPHA camp",
+    },
+  ],
+  "winter-camp": [
+    {
+      src: "/images/camp-winter-basketball.jpg",
+      alt: "Students playing outdoor basketball during INPHA Winter Camp",
+    },
+    {
+      src: "/images/camp-chess-indoor.jpg",
+      alt: "Indoor chess and collaborative skill-building session during INPHA Winter Camp",
+    },
+  ],
+  "specialized-workshops": [
+    {
+      src: "/images/workshop-digital-safety.jpg",
+      alt: "INPHA digital footprint and online safety workshop for students",
+    },
+    {
+      src: "/images/workshop-first-aid-cpr.jpg",
+      alt: "First-aid and CPR life-saving awareness training session for students",
+    },
+    {
+      src: "/images/workshop-fire-safety.jpg",
+      alt: "School campus fire safety drill and awareness demonstration by INPHA",
+    },
+  ],
+  "public-speaking": [
+    {
+      src: "/images/skill-debate-speaking.jpg",
+      alt: "Student speaking confidently at podium during INPHA Public Speaking workshop",
+    },
+  ],
+  "creative-writing": [
+    {
+      src: "/images/skill-thinking-collaboration.jpg",
+      alt: "Students collaborating on creative writing and group storytelling tasks",
+    },
+  ],
+  "critical-thinking": [
+    {
+      src: "/images/skill-thinking-collaboration.jpg",
+      alt: "Students discussing and analyzing ideas in INPHA Critical Thinking lab",
+    },
+  ],
+  "design-thinking": [
+    {
+      src: "/images/skill-design-prototyping.jpg",
+      alt: "Students creating hands-on prototypes in INPHA Design Thinking workshop",
+    },
+  ],
+  "design-intelligence": [
+    {
+      src: "/images/skill-design-prototyping.jpg",
+      alt: "Students exploring visual layout and design intelligence concepts",
+    },
+  ],
+  "debating-skills": [
+    {
+      src: "/images/skill-debate-speaking.jpg",
+      alt: "Inter-team school debate round with moderator and student speakers",
+    },
+  ],
+};
+
 export function generateStaticParams() {
   return serviceSlugs.map((slug) => ({ slug }));
 }
@@ -246,6 +344,33 @@ export default async function ServiceHubPage({
               </div>
 
               <div className="space-y-4">
+                {serviceGalleryMap[service.slug] && (
+                  <div
+                    className={`grid gap-3 ${
+                      serviceGalleryMap[service.slug].length >= 3
+                        ? "grid-cols-3 max-sm:grid-cols-1"
+                        : serviceGalleryMap[service.slug].length === 2
+                          ? "grid-cols-2 max-sm:grid-cols-1"
+                          : "grid-cols-1"
+                    }`}
+                  >
+                    {serviceGalleryMap[service.slug].map((photo) => (
+                      <div
+                        key={photo.src}
+                        className="relative h-48 overflow-hidden rounded-2xl border border-[#dbe7ef] bg-[#eef5fc] shadow-[0_8px_22px_rgba(32,82,125,0.08)]"
+                      >
+                        <img
+                          src={photo.src}
+                          alt={photo.alt}
+                          loading="lazy"
+                          decoding="async"
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                    ))}
+                  </div>
+                )}
+
                 <div className="rounded-[24px] border border-[#dbe7ef] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)]">
                   <p className="m-0 text-[11px] font-bold uppercase tracking-[0.14em] text-[#4a6a8a]">
                     What INPHA delivers
