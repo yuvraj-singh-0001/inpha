@@ -237,7 +237,7 @@ export default function ServicesPage() {
 
       <SchoolCareSpotlightSection badgeNumber="04" />
 
-      <WhyChooseSection badgeNumber="05" />
+      <WhyChooseSection />
 
       <ServiceDetailGrid
         sectionNumber="01"

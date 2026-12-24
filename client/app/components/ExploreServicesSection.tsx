@@ -272,11 +272,18 @@ export default function ExploreServicesSection({
               </div>
             )}
 
-            <h2 className="m-0 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-tight tracking-[-.03em] text-[#123c6d]">
+            <h2 className="m-0 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]">
               {heading}
             </h2>
-            <p className="mb-0 mt-2.5 max-w-3xl text-[clamp(14px,1.2vw,16px)] leading-relaxed text-[#587391]">
-              {subheading}
+            <p className="mb-0 mt-2.5 max-w-3xl text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+              <strong className="font-semibold text-[#123c6d]">
+                Practical school &amp; student programs
+              </strong>{" "}
+              (B2B &amp; B2C), alongside{" "}
+              <strong className="font-semibold text-[#123c6d]">
+                custom app, website, and creative brand solutions
+              </strong>{" "}
+              for growing organizations—{subheading ? "delivered on-site and online." : ""}
             </p>
           </div>
 
@@ -389,8 +396,33 @@ export default function ExploreServicesSection({
                         {slide.title}
                       </h3>
 
-                      <p className="m-0 max-w-[560px] text-[15px] font-medium leading-relaxed text-white/85 sm:text-base">
-                        {slide.description}
+                      <p className="m-0 max-w-[560px] text-[15px] leading-[1.68] text-white/85 sm:text-[16px]">
+                        {isSchool ? (
+                          <>
+                            <strong className="font-semibold text-white">
+                              Practical school support, policy development,
+                              teacher training and campus setup (B2B)
+                            </strong>
+                            , alongside{" "}
+                            <strong className="font-semibold text-[#ffd275]">
+                              student camps, public speaking, writing, thinking
+                              and debating programs (B2C)
+                            </strong>
+                            —delivered on-site and online.
+                          </>
+                        ) : (
+                          <>
+                            <strong className="font-semibold text-white">
+                              App development, responsive website design, video
+                              editing, graphic and logo design
+                            </strong>
+                            , plus{" "}
+                            <strong className="font-semibold text-[#ffd275]">
+                              social media template &amp; campaign support
+                            </strong>
+                            —all from one creative technology team.
+                          </>
+                        )}
                       </p>
                     </div>
 

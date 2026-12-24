@@ -72,9 +72,13 @@ export default function GetInTouchSection({
             We&apos;ll take it from there.
           </h2>
 
-          <p className="m-0 max-w-[480px] text-[15px] leading-[1.65] text-[#3c5673]">
+          <p className="m-0 max-w-[500px] text-[15.5px] leading-[1.68] text-[#35506d] sm:text-[16px]">
             Select an enquiry type below to pre-fill the form, or reach our
-            team directly.
+            team directly for a{" "}
+            <strong className="font-bold text-[#123c6d]">
+              free consultation
+            </strong>
+            .
           </p>
 
           <ul className="mb-5 mt-6 list-none border-t border-[#e2c478] p-0">

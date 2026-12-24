@@ -188,8 +188,6 @@ function OverviewRow({
 }
 
 export default function ServicesOverviewSection({
-  badgeNumber = "03",
-  badgeLabel = "SERVICES",
   heading = "Everything INPHA does",
   subheading = "Our core work in School & Student growth, backed by our in-house Tech & Creative expert team.",
   showAllServicesButton = true,
@@ -315,22 +313,22 @@ export default function ServicesOverviewSection({
     >
       <div className="mx-auto mb-6 flex w-full max-w-[1380px] flex-wrap items-end justify-between gap-4 sm:mb-8">
         <div>
-          <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
-            <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
-              {badgeNumber}
-            </span>
-            <span className="pr-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#4a6a8a]">
-              {badgeLabel}
-            </span>
-          </div>
           <h2
             id={`${id}-heading`}
-            className="mb-1.5 mt-3 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
+            className="mb-1.5 mt-0 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
           >
             {heading}
           </h2>
-          <p className="m-0 max-w-[740px] text-[15px] leading-relaxed text-[#587391] sm:text-[16px]">
-            {subheading}
+          <p className="m-0 max-w-[760px] text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+            Our core work in{" "}
+            <strong className="font-semibold text-[#123c6d]">
+              School &amp; Student growth
+            </strong>
+            , backed by our{" "}
+            <strong className="font-semibold text-[#123c6d]">
+              in-house Tech &amp; Creative expert team
+            </strong>
+            {subheading ? "—planned and delivered under one roof." : "."}
           </p>
         </div>
 

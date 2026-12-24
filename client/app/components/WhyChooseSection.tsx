@@ -80,23 +80,26 @@ const commitments = [
   {
     icon: <UsersIcon />,
     title: "End-to-end consultation",
-    description: "Planning before any work starts",
+    highlight: "Planning before any work starts",
+    rest: "—aligned around your exact school or project goals.",
   },
   {
     icon: <DeliveryIcon />,
     title: "On-ground and online delivery",
-    description: "Camps, training and campus setup; remote where applicable",
+    highlight: "Camps, training and campus setup",
+    rest: "; delivered smoothly on-site or remotely where applicable.",
   },
   {
     icon: <ShieldIcon />,
     title: "Dedicated follow-up",
-    description: "Support after delivery",
+    highlight: "Continued support after delivery",
+    rest: "—so your team or website stays supported long term.",
   },
   {
     icon: <SparkleIcon />,
-    title: "One team",
-    description:
-      "School services and tech/branding services, so no multiple vendors",
+    title: "One connected team",
+    highlight: "School services + tech & branding",
+    rest: "under one roof, so you never juggle multiple vendors.",
   },
 ];
 
@@ -116,7 +119,6 @@ const stats = [
 ];
 
 export default function WhyChooseSection({
-  badgeNumber = "05",
   id = "why-choose-inpha",
   fullScreen = false,
 }: {
@@ -135,23 +137,17 @@ export default function WhyChooseSection({
       <div className="mx-auto w-full max-w-[1280px]">
         <div className="mb-7 flex flex-wrap items-end justify-between gap-4 sm:mb-8">
           <div>
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#d6e4f2] bg-[#e5effa] px-2.5 py-1">
-              <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
-                {badgeNumber}
-              </span>
-              <span className="pr-1 text-[11px] font-bold uppercase tracking-[0.14em] text-[#4a6a8a]">
-                WHY US
-              </span>
-            </div>
-
             <h2
               id={`${id}-heading`}
-              className="mb-1.5 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
+              className="mb-1.5 mt-0 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
             >
               Why choose INPHA
             </h2>
-            <p className="m-0 text-[15px] text-[#587391]">
-              Four core commitments guiding every partnership.
+            <p className="m-0 text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+              <strong className="font-semibold text-[#123c6d]">
+                Four core commitments
+              </strong>{" "}
+              guiding every school, student, and technology partnership.
             </p>
           </div>
 
@@ -176,8 +172,11 @@ export default function WhyChooseSection({
               <h3 className="m-0 font-serif text-[20px] font-bold leading-snug text-[#123c6d]">
                 {item.title}
               </h3>
-              <p className="mb-0 mt-2.5 text-[13px] leading-relaxed text-[#587391]">
-                {item.description}
+              <p className="mb-0 mt-2.5 text-[13.5px] leading-relaxed text-[#4a6583]">
+                <strong className="font-semibold text-[#123c6d]">
+                  {item.highlight}
+                </strong>{" "}
+                {item.rest}
               </p>
             </article>
           ))}
@@ -199,7 +198,7 @@ export default function WhyChooseSection({
                 <strong className="block font-serif text-[clamp(32px,3.6vw,44px)] font-bold leading-none text-[#123c6d]">
                   {stat.value}
                 </strong>
-                <p className="mb-0 mt-2.5 text-[13px] font-medium text-[#8a6220]">
+                <p className="mb-0 mt-2.5 text-[13.5px] font-semibold text-[#7a5406]">
                   {stat.label}
                 </p>
               </div>

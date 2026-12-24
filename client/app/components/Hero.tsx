@@ -15,12 +15,19 @@ export default function Hero() {
             </em>
           </h1>
 
-          <p className="m-0 max-w-[630px] text-[clamp(15px,1.3vw,18px)] leading-[1.68] text-[#526d8a]">
+          <p className="m-0 max-w-[640px] text-[clamp(15.5px,1.35vw,18px)] leading-[1.7] text-[#4a6583]">
             INPHA connects education and technology under one roof—helping
-            schools with policy development, teacher training, campus setup and
-            student summer &amp; winter camps, while serving businesses as a
-            dedicated app development, website development company, creative
-            design and social media partner.
+            schools with{" "}
+            <strong className="font-semibold text-[#123c6d]">
+              policy development, teacher training, campus setup, and student
+              summer &amp; winter camps
+            </strong>
+            , while serving businesses as a dedicated{" "}
+            <strong className="font-semibold text-[#123c6d]">
+              app development, website development, creative design, and social
+              media partner
+            </strong>
+            .
           </p>
 
           <div className="mt-6 flex flex-wrap gap-3 max-sm:flex-col max-sm:items-stretch">
@@ -44,7 +51,7 @@ export default function Hero() {
             </Link>
           </div>
 
-          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[13px] font-medium text-[#526d8a]">
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-[13.5px] font-semibold text-[#355679]">
             <span>
               <b className="text-emerald-500">✓</b> &nbsp; School policy &amp;
               teacher training

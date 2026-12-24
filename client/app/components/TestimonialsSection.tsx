@@ -54,14 +54,17 @@ export default function TestimonialsSection({
 
             <h2
               id={`${id}-heading`}
-              className="mb-1.5 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.1] tracking-[-0.025em] text-[#123c6d]"
+              className="mb-2 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
             >
               What schools, parents
               <br />
               and clients say
             </h2>
-            <p className="m-0 text-[15px] text-[#587391]">
-              Only verified testimonials will appear here.
+            <p className="m-0 text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+              <strong className="font-semibold text-[#123c6d]">
+                Verified partnerships &amp; client experiences
+              </strong>{" "}
+              across schools, parents and digital builds.
             </p>
           </div>
 

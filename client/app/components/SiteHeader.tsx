@@ -33,24 +33,22 @@ export default function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#dce8f2]/90 bg-white/95 shadow-[0_6px_22px_rgba(39,77,112,0.08)] backdrop-blur-md">
-      <div className="mx-auto w-full max-w-[1360px] px-[clamp(16px,4vw,48px)] py-2.5 sm:py-3">
-        <div className="flex items-center justify-between gap-3 xl:gap-6">
+      <div className="mx-auto flex h-16 w-full max-w-[1360px] items-center px-[clamp(16px,4vw,48px)] sm:h-[68px]">
+        <div className="flex w-full items-center justify-between gap-3 xl:gap-6">
           <Link
-            className="flex min-w-0 shrink-0 items-center gap-2.5"
+            className="flex min-w-0 shrink-0 items-center py-0"
             href="/"
             aria-label="INPHA home"
           >
-            <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-[50%_50%_45%_45%] bg-[linear-gradient(150deg,#ffb31e_20%,#2cbb82_55%,#176abc)] font-serif text-lg font-bold text-white sm:h-10 sm:w-10 sm:text-xl">
-              I
-            </span>
-            <span className="min-w-0">
-              <strong className="block text-lg leading-none tracking-[.03em] text-[#17477c] sm:text-[21px]">
-                INPHA
-              </strong>
-              <small className="mt-1 hidden truncate text-[10px] tracking-[.12em] text-[#7185a0] min-[370px]:block">
-                Education · Technology · Creative
-              </small>
-            </span>
+            <img
+              src="/images/inpha-logo.png"
+              alt="INPHA — Empower, Innovate, Elevate"
+              width={948}
+              height={267}
+              loading="eager"
+              decoding="async"
+              className="h-12 w-auto object-contain sm:h-[54px]"
+            />
           </Link>
 
           <nav

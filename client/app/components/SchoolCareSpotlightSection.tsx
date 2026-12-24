@@ -53,21 +53,21 @@ export default function SchoolCareSpotlightSection({
   badgeNumber?: string;
   id?: string;
 }) {
-  const [activePhotoIndex, setActivePhotoIndex] = useState(1);
+  const [activePhotoIndex, setActivePhotoIndex] = useState(0);
 
   return (
     <section
       id={id}
       aria-labelledby={`${id}-heading`}
-      className="relative w-full scroll-mt-20 overflow-hidden bg-[radial-gradient(circle_at_88%_88%,rgba(39,179,134,0.28),transparent_44%),linear-gradient(135deg,#185296_0%,#113d73_55%,#0e325e_100%)] px-[clamp(16px,4vw,64px)] py-[clamp(34px,4.5vw,56px)] text-white"
+      className="relative w-full scroll-mt-20 overflow-hidden bg-[radial-gradient(circle_at_88%_88%,rgba(39,179,134,0.28),transparent_44%),linear-gradient(135deg,#185296_0%,#113d73_55%,#0e325e_100%)] px-[clamp(16px,4vw,64px)] py-[clamp(36px,5vw,60px)] text-white"
     >
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.045)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.045)_1px,transparent_1px)] bg-[size:32px_32px]"
       />
 
-      <div className="relative z-10 mx-auto grid w-full max-w-[1440px] grid-cols-1 items-center gap-[clamp(24px,4vw,52px)] lg:grid-cols-[1.1fr_0.9fr]">
-        <div>
+      <div className="relative z-10 mx-auto grid w-full max-w-[1440px] grid-cols-1 items-stretch gap-[clamp(24px,4vw,52px)] lg:grid-cols-[0.95fr_1.05fr]">
+        <div className="flex flex-col justify-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-2.5 py-1">
             <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
               {badgeNumber}
@@ -86,10 +86,15 @@ export default function SchoolCareSpotlightSection({
             school can rely on.
           </h2>
 
-          <p className="m-0 max-w-[540px] text-[15px] leading-[1.6] text-white/80">
-            School policy development, teacher training, and campus and
-            learning-environment setup — planned with you first, supported
-            after delivery.
+          <p className="m-0 max-w-[540px] text-[15.5px] leading-[1.68] text-white/85 sm:text-[16px]">
+            <strong className="font-semibold text-white">
+              School policy development, teacher training, and campus &amp;
+              learning-environment setup
+            </strong>{" "}
+            —{" "}
+            <strong className="font-semibold text-[#ffd275]">
+              planned with you first, supported after delivery.
+            </strong>
           </p>
 
           <ul className="mb-6 mt-5 list-none border-t border-white/15 p-0">
@@ -112,7 +117,7 @@ export default function SchoolCareSpotlightSection({
                       {item.number}
                     </span>
                     <span
-                      className={`text-[14px] font-medium transition-colors sm:text-[15px] ${
+                      className={`text-[15px] font-semibold transition-colors sm:text-[16px] ${
                         activePhotoIndex === idx
                           ? "text-[#ffd275]"
                           : "text-white/95 group-hover:text-[#ffd275]"
@@ -149,33 +154,29 @@ export default function SchoolCareSpotlightSection({
           </div>
         </div>
 
-        <div className="relative flex justify-end max-lg:justify-center">
-          <div className="relative flex min-h-[240px] w-full max-w-[440px] flex-col items-center justify-center overflow-hidden rounded-[22px] border border-white/20 bg-[#0d2b52] shadow-[0_18px_40px_rgba(9,24,46,0.3)] sm:min-h-[300px]">
-            <div
-              className="absolute inset-0 flex h-full w-full transition-transform duration-500 ease-out"
-              style={{
-                transform: `translateX(-${activePhotoIndex * 100}%)`,
-              }}
-            >
-              {schoolCareItems.map((item) => (
-                <div
-                  key={item.number}
-                  className="relative h-full min-w-full shrink-0"
-                >
-                  <img
-                    src={item.image}
-                    alt={item.caption}
-                    className="h-full w-full object-cover"
-                    loading="lazy"
-                    decoding="async"
-                  />
-                </div>
-              ))}
-            </div>
+        <div className="relative flex h-full w-full items-stretch">
+          <div className="relative flex min-h-[280px] w-full flex-1 flex-col items-center justify-center overflow-hidden rounded-[24px] border border-white/25 bg-[#0d2b52] shadow-[0_22px_50px_rgba(9,24,46,0.35)] sm:min-h-[360px] lg:min-h-[430px]">
+            {schoolCareItems.map((item, idx) => (
+              <div
+                key={item.number}
+                aria-hidden={activePhotoIndex !== idx}
+                className={`absolute inset-0 h-full w-full transition-opacity duration-500 ease-out ${
+                  activePhotoIndex === idx ? "opacity-100" : "opacity-0"
+                }`}
+              >
+                <img
+                  src={item.image}
+                  alt={item.caption}
+                  className="h-full w-full object-cover object-center"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+            ))}
 
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b2649]/80 via-[#123c6d]/20 to-transparent"
+              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b2649]/75 via-[#123c6d]/15 to-transparent"
             />
 
             <div className="absolute right-3 top-3 z-20 flex items-center gap-2 rounded-2xl bg-white px-3 py-2 shadow-[0_14px_30px_rgba(9,24,46,0.28)] sm:right-4 sm:top-4 sm:gap-2.5 sm:px-4 sm:py-2.5">

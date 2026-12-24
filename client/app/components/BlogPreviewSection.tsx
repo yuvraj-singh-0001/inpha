@@ -67,12 +67,16 @@ export default function BlogPreviewSection({
 
             <h2
               id={`${id}-heading`}
-              className="mb-1.5 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
+              className="mb-2 mt-3.5 font-serif text-[clamp(28px,3.4vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]"
             >
-              From the blog
+              From the INPHA journal
             </h2>
-            <p className="m-0 text-[15px] text-[#587391]">
-              Parenting, education, branding and tech.
+            <p className="m-0 text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+              Practical guides on{" "}
+              <strong className="font-semibold text-[#123c6d]">
+                school policies, student camps, branding, websites &amp; apps
+              </strong>
+              .
             </p>
           </div>
 

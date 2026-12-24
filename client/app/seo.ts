@@ -204,6 +204,7 @@ export const organizationJsonLd = {
   name: "INPHA",
   alternateName: "INPHA Education & Technology",
   url: SITE_URL,
+  logo: `${SITE_URL}/images/inpha-logo.png`,
   image: `${SITE_URL}/images/school-campus-planning.jpg`,
   description:
     "INPHA is an integrated education, student camp and digital technology partner offering school policy development, teacher training, campus setup, summer & winter camps, student skill labs, custom app development, responsive website development, video editing, graphic design, logo design and social media campaign management.",
