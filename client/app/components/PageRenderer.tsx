@@ -107,7 +107,7 @@ export function LandingPage() {
       badgeNumber="03"
       badgeLabel="SERVICES"
       heading="Everything INPHA does"
-      subheading="Twelve services, two connected lines."
+      subheading="Our core work in School & Student growth, backed by our in-house Tech & Creative expert team."
       showAllServicesButton={true}
       fullScreen={true}
     />

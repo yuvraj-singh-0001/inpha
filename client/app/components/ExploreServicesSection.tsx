@@ -212,23 +212,29 @@ export default function ExploreServicesSection({
   const [hoveredBgIndex, setHoveredBgIndex] = useState<number | null>(null);
 
   useEffect(() => {
-    if (isPaused) return;
-    if (
-      typeof window !== "undefined" &&
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches
-    ) {
-      return;
-    }
+    const resetInteractionState = () => {
+      if (document.visibilityState === "visible") {
+        setHoveredBgIndex(null);
+        setIsPaused(false);
+      }
+    };
 
-    const timer = window.setInterval(() => {
-      setActiveIndex((prev) => (prev === 0 ? 1 : 0));
-    }, 5000);
+    const handlePageShow = () => {
+      setHoveredBgIndex(null);
+      setIsPaused(false);
+    };
 
-    return () => window.clearInterval(timer);
-  }, [isPaused]);
+    window.addEventListener("pageshow", handlePageShow);
+    document.addEventListener("visibilitychange", resetInteractionState);
+
+    return () => {
+      window.removeEventListener("pageshow", handlePageShow);
+      document.removeEventListener("visibilitychange", resetInteractionState);
+    };
+  }, []);
 
   useEffect(() => {
-    if (activeIndex !== 0 || hoveredBgIndex !== null) return;
+    if (isPaused || activeIndex !== 0 || hoveredBgIndex !== null) return;
     if (
       typeof window !== "undefined" &&
       window.matchMedia("(prefers-reduced-motion: reduce)").matches
@@ -241,7 +247,7 @@ export default function ExploreServicesSection({
     }, 3200);
 
     return () => window.clearInterval(bgTimer);
-  }, [activeIndex, hoveredBgIndex]);
+  }, [isPaused, activeIndex, hoveredBgIndex]);
 
   const effectiveBgIndex = hoveredBgIndex ?? autoBgIndex;
   const currentSlide = slides[activeIndex];
@@ -312,11 +318,7 @@ export default function ExploreServicesSection({
             setIsPaused(false);
             setHoveredBgIndex(null);
           }}
-          className={`relative isolate overflow-hidden rounded-[24px] bg-gradient-to-br ${currentSlide.bgClass} text-white shadow-[0_18px_42px_rgba(17,44,72,0.16)] transition-colors duration-700 ${
-            activeIndex === 1
-              ? "before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:bg-[linear-gradient(rgba(255,255,255,.075)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.075)_1px,transparent_1px)] before:bg-[size:29px_29px]"
-              : ""
-          }`}
+          className={`relative isolate overflow-hidden rounded-[24px] bg-gradient-to-br ${currentSlide.bgClass} text-white shadow-[0_18px_42px_rgba(17,44,72,0.16)] transition-colors duration-700`}
         >
           <div className="grid">
             {slides.map((slide, idx) => {
@@ -333,7 +335,7 @@ export default function ExploreServicesSection({
                       : "pointer-events-none translate-y-3 opacity-0"
                   }`}
                 >
-                  {isSchool && (
+                  {isSchool ? (
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
@@ -360,6 +362,20 @@ export default function ExploreServicesSection({
                         ))}
                       </div>
                       <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(12,42,84,0.68)_0%,rgba(20,66,122,0.42)_48%,rgba(16,52,96,0.28)_100%)]" />
+                    </div>
+                  ) : (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 -z-10 overflow-hidden"
+                    >
+                      <img
+                        src="/images/tech-creative-studio.jpg"
+                        alt=""
+                        loading="eager"
+                        decoding="async"
+                        className="h-full w-full scale-[1.03] object-cover object-center"
+                      />
+                      <div className="absolute inset-0 bg-[linear-gradient(105deg,rgba(11,29,56,0.72)_0%,rgba(16,40,68,0.46)_48%,rgba(14,34,60,0.34)_100%)]" />
                     </div>
                   )}
                   <div className="flex h-full flex-col justify-between drop-shadow-[0_1px_2px_rgba(8,24,48,0.55)]">
@@ -451,7 +467,7 @@ export default function ExploreServicesSection({
 
                   <div
                     className={`rounded-2xl border border-white/20 p-5 backdrop-blur-md sm:p-6 ${
-                      isSchool ? "bg-[#0c2749]/55" : "bg-white/[0.08]"
+                      isSchool ? "bg-[#0c2749]/55" : "bg-[#0a1e38]/55"
                     }`}
                   >
                     <div className="mb-3 flex flex-wrap items-center justify-between gap-2.5">
