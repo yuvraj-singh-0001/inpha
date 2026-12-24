@@ -47,7 +47,6 @@ function PresentationIcon() {
 }
 
 export default function SchoolCareSpotlightSection({
-  badgeNumber = "04",
   id = "school-care",
 }: {
   badgeNumber?: string;
@@ -68,18 +67,9 @@ export default function SchoolCareSpotlightSection({
 
       <div className="relative z-10 mx-auto grid w-full max-w-[1440px] grid-cols-1 items-stretch gap-[clamp(24px,4vw,52px)] lg:grid-cols-[0.95fr_1.05fr]">
         <div className="flex flex-col justify-center">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-2.5 py-1">
-            <span className="rounded-full bg-[#ffad13] px-2 py-0.5 text-[11px] font-bold leading-none text-[#143a66]">
-              {badgeNumber}
-            </span>
-            <span className="pr-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-white/90">
-              SCHOOL CARE
-            </span>
-          </div>
-
           <h2
             id={`${id}-heading`}
-            className="mb-3 mt-4 font-serif text-[clamp(30px,3.8vw,48px)] font-bold leading-[1.06] tracking-[-0.03em] text-white"
+            className="mb-3 mt-0 font-serif text-[clamp(30px,3.8vw,48px)] font-bold leading-[1.06] tracking-[-0.03em] text-white"
           >
             The partner a
             <br />
