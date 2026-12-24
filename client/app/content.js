@@ -24,9 +24,9 @@ export const pages = {
     sections: [["Policy development", "Build clear and practical school policies."], ["Teacher training", "Support teachers with focused training and workshops."], ["Campus & environment", "Create environments where children can learn comfortably."]],
   },
   student: {
-    title: "Student Learning Programs, Summer & Winter Camps and Workshops",
-    description: "Student development programs including summer camps, winter camps and specialized workshops and awareness sessions that build curiosity, creativity and confidence.",
-    sections: [["Explore", "Hands-on activities for curiosity and confidence."], ["Create", "Creative sessions that encourage expression and collaboration."], ["Grow", "Programs shaped around each child's development."]],
+    title: "Student Programs, Camps, Public Speaking, Writing, Thinking & Debating",
+    description: "B2B school programs and B2C student batches including summer camps, winter camps, workshops, public speaking, creative writing, critical thinking, design thinking, design intelligence and debating skills.",
+    sections: [["Explore", "Hands-on camps and workshops for curiosity and confidence."], ["Create", "Creative writing, design thinking and design intelligence labs."], ["Communicate", "Public speaking, critical thinking and debating skills."]],
   },
   tech: {
     title: "App Development & Website Development Company | Tech Solutions",

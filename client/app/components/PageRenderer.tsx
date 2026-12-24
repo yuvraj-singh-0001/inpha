@@ -115,6 +115,6 @@ export function LandingPage() {
     <WhyChooseSection badgeNumber="05" fullScreen={true} />
     <TestimonialsSection badgeNumber="06" showFilter={true} fullScreen={true} />
     <BlogPreviewSection badgeNumber="07" fullScreen={true} />
-    <GetInTouchSection fullScreen={true} />
+    <GetInTouchSection />
   </>;
 }

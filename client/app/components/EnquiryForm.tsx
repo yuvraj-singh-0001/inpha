@@ -5,6 +5,7 @@ import { useEffect, useState, type FormEvent } from "react";
 import {
   getServiceBySlug,
   schoolStudentServices,
+  studentSkillServices,
   techCreativeServices,
 } from "../servicesData";
 
@@ -42,12 +43,14 @@ export default function EnquiryForm({
   submitLabel = "Request Free Consultation",
   redirectOnSuccess = true,
   compact = false,
+  variant = "card",
 }: {
   defaultService?: string;
   defaultAudience?: string;
   submitLabel?: string;
   redirectOnSuccess?: boolean;
   compact?: boolean;
+  variant?: "card" | "plain";
 }) {
   const router = useRouter();
   const pathname = usePathname();
@@ -183,13 +186,22 @@ export default function EnquiryForm({
     );
   }
 
+  const isPlain = variant === "plain";
+  const fieldClass = isPlain
+    ? "w-full rounded-xl border border-[#dfca8b] bg-white px-4 py-3 text-[15px] text-[#123c6d] placeholder:text-[#7a8fa5] transition focus:border-[#123c6d] focus:outline-none focus:ring-3 focus:ring-[#123c6d]/15"
+    : inputStyle;
+
   return (
     <form
       onSubmit={handleSubmit}
       noValidate
-      className={`rounded-[24px] border border-[#dbe7ef] bg-white shadow-[0_14px_36px_rgba(32,82,125,0.08)] ${
-        compact ? "p-7 max-sm:p-5" : "p-8 max-sm:p-5"
-      }`}
+      className={
+        isPlain
+          ? "w-full bg-transparent p-0"
+          : `rounded-[24px] border border-[#dbe7ef] bg-white shadow-[0_14px_36px_rgba(32,82,125,0.08)] ${
+              compact ? "p-7 max-sm:p-5" : "p-8 max-sm:p-5"
+            }`
+      }
     >
       <div className="mb-5">
         <span className={labelStyle}>I am enquiring as *</span>
@@ -224,11 +236,18 @@ export default function EnquiryForm({
             id={`service-${compact ? "c" : "f"}`}
             value={service}
             onChange={(e) => setService(e.target.value)}
-            className={inputStyle}
+            className={fieldClass}
           >
             <option value="">General Consultation / Not sure yet</option>
             <optgroup label="School & Student">
               {schoolStudentServices.map((item) => (
+                <option key={item.slug} value={item.title}>
+                  {item.number}. {item.title}
+                </option>
+              ))}
+            </optgroup>
+            <optgroup label="Student Skill Labs (B2B & B2C)">
+              {studentSkillServices.map((item) => (
                 <option key={item.slug} value={item.title}>
                   {item.number}. {item.title}
                 </option>
@@ -256,7 +275,7 @@ export default function EnquiryForm({
             placeholder="e.g. Ananya Sharma"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className={inputStyle}
+            className={fieldClass}
           />
         </div>
 
@@ -272,7 +291,7 @@ export default function EnquiryForm({
             placeholder="+91 98765 43210"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className={inputStyle}
+            className={fieldClass}
           />
         </div>
 
@@ -288,7 +307,7 @@ export default function EnquiryForm({
             placeholder="name@organization.com"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            className={inputStyle}
+            className={fieldClass}
           />
         </div>
 
@@ -302,7 +321,7 @@ export default function EnquiryForm({
             placeholder="Share your school name, business goal, timeline, or any questions..."
             value={message}
             onChange={(e) => setMessage(e.target.value)}
-            className={inputStyle}
+            className={fieldClass}
           />
         </div>
       </div>
@@ -321,14 +340,18 @@ export default function EnquiryForm({
         <button
           type="submit"
           disabled={status === "submitting"}
-          className="inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full bg-[#ffad13] px-6 py-3.5 text-sm font-bold text-[#143a66] shadow-[0_10px_22px_rgba(235,163,36,0.28)] transition hover:bg-[#ffc64f] disabled:cursor-not-allowed disabled:opacity-65"
+          className={`inline-flex w-full cursor-pointer items-center justify-center gap-2.5 rounded-full px-6 py-3.5 text-sm font-bold transition disabled:cursor-not-allowed disabled:opacity-65 ${
+            isPlain
+              ? "bg-[#123864] text-white shadow-[0_10px_22px_rgba(18,56,100,0.22)] hover:bg-[#194a85]"
+              : "bg-[#ffad13] text-[#143a66] shadow-[0_10px_22px_rgba(235,163,36,0.28)] hover:bg-[#ffc64f]"
+          }`}
         >
           <span>
             {status === "submitting" ? "Sending your enquiry..." : submitLabel}
           </span>
           <span aria-hidden="true">↗</span>
         </button>
-        <p className="m-0 text-center text-xs text-[#607995]">
+        <p className={`m-0 text-center text-xs ${isPlain ? "text-[#3f5873]" : "text-[#607995]"}`}>
           No spam. Reviewed directly by the INPHA team with clear scope &amp; next steps.
         </p>
       </div>

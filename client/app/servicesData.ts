@@ -1036,6 +1036,440 @@ export const servicesCatalog: ServiceItem[] = [
   },
 ];
 
+export const studentSkillServices: ServiceItem[] = [
+  {
+    number: "07",
+    slug: "public-speaking",
+    title: "Public Speaking",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Confidence-building public speaking, voice modulation, stage presence and structured presentation programs for students and schools.",
+    seoTitle: "Public Speaking Classes & Workshops for Students",
+    seoDescription:
+      "INPHA Public Speaking programs help students overcome stage fear, organize ideas clearly and speak with confidence—available B2B for schools and B2C for individual learners.",
+    heroHeadline: "Helping young learners speak clearly and stand with confidence.",
+    heroIntro:
+      "Our Public Speaking modules give students practical stage practice, storytelling structure and voice clarity in an encouraging environment.",
+    audienceTitle: "Confident communication for classrooms, stages and everyday life",
+    audienceDescription:
+      "Delivered both as school-wide skill labs (B2B) and direct small-batch student programs (B2C), our sessions turn shy hesitation into poised expression.",
+    audiencePoints: [
+      "Students building confidence for assemblies, competitions and interviews",
+      "Schools integrating structured communication labs into weekly timetables",
+      "Parents seeking practical, interactive speaking practice for children",
+    ],
+    deliverables: [
+      {
+        title: "Stage Presence & Body Language",
+        description:
+          "Posture, eye contact, breathing and natural gesture exercises.",
+      },
+      {
+        title: "Speech Structuring",
+        description:
+          "Simple openings, clear middle points and memorable closings.",
+      },
+      {
+        title: "Impromptu Speaking Drills",
+        description:
+          "Quick thinking games that reduce hesitation on the spot.",
+      },
+      {
+        title: "Showcase Presentations",
+        description:
+          "Supportive mini-talks with constructive facilitator feedback.",
+      },
+    ],
+    process: [
+      {
+        title: "Comfort & Baseline",
+        description:
+          "Create a low-pressure group space where every learner feels heard.",
+      },
+      {
+        title: "Guided Practice",
+        description:
+          "Build fluency through short speeches, storytelling and peer activities.",
+      },
+      {
+        title: "Stage Showcase",
+        description:
+          "Deliver a polished talk with personal feedback for continued growth.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Are Public Speaking sessions available for both schools (B2B) and individual students (B2C)?",
+        answer:
+          "Yes. Schools can host INPHA Public Speaking modules for entire grades, and parents can enrol children directly in our student cohorts.",
+      },
+    ],
+  },
+  {
+    number: "08",
+    slug: "creative-writing",
+    title: "Creative Writing",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Imaginative storytelling, expressive vocabulary, journal craft and structured narrative workshops for young writers.",
+    seoTitle: "Creative Writing Workshops & Programs for Students",
+    seoDescription:
+      "Build imagination, clarity and joyful writing habits with INPHA Creative Writing programs for schools (B2B) and students (B2C).",
+    heroHeadline: "Turning raw imagination into expressive, structured stories.",
+    heroIntro:
+      "Our Creative Writing programs help students move past blank-page anxiety through prompts, character building, dialogue and vivid description.",
+    audienceTitle: "Writing that feels expressive rather than mechanical",
+    audienceDescription:
+      "Designed for both school enrichment programs and direct student batches, we nurture original voice alongside clear sentence craft.",
+    audiencePoints: [
+      "Students exploring short stories, essays, poetry and reflective writing",
+      "Schools strengthening language fluency beyond rote textbook answers",
+      "Learners building clearer thought organization through writing",
+    ],
+    deliverables: [
+      {
+        title: "Story & Character Building",
+        description:
+          "Techniques for inventing settings, characters and engaging plots.",
+      },
+      {
+        title: "Expressive Vocabulary Labs",
+        description:
+          "Word choice exercises that make descriptions vivid and natural.",
+      },
+      {
+        title: "Editing & Clarity Habits",
+        description:
+          "Learning how to revise drafts for flow, rhythm and clear meaning.",
+      },
+      {
+        title: "Student Anthology & Reading",
+        description:
+          "Finished pieces compiled or read aloud to celebrate young authors.",
+      },
+    ],
+    process: [
+      {
+        title: "Spark Curiosity",
+        description:
+          "Use visual, sensory and situational prompts to start writing effortlessly.",
+      },
+      {
+        title: "Craft & Structure",
+        description:
+          "Explore pacing, perspective and descriptive detail in guided workshops.",
+      },
+      {
+        title: "Polish & Share",
+        description:
+          "Refine a finished story or piece with encouraging facilitator notes.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does Creative Writing help with school academics as well?",
+        answer:
+          "Yes. Stronger story structure, vocabulary and clarity directly improve essay writing, comprehension and expressive answers across subjects.",
+      },
+    ],
+  },
+  {
+    number: "09",
+    slug: "critical-thinking",
+    title: "Critical Thinking",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Analytical reasoning, questioning assumptions, evidence evaluation and real-world problem solving for school learners.",
+    seoTitle: "Critical Thinking Programs & Workshops for Students & Schools",
+    seoDescription:
+      "Develop independent reasoning, logical analysis and decision-making skills with INPHA Critical Thinking workshops for schools and students.",
+    heroHeadline: "Teaching students how to think, question and reason clearly.",
+    heroIntro:
+      "Critical Thinking goes beyond memorizing answers. INPHA uses puzzles, real-world scenarios and structured inquiry to help students analyze information thoughtfully.",
+    audienceTitle: "Independent reasoning for modern classrooms and daily decisions",
+    audienceDescription:
+      "Available for school partnerships (B2B) and direct student enrollments (B2C), our sessions strengthen logic, curiosity and thoughtful judgment.",
+    audiencePoints: [
+      "Students learning to spot assumptions, bias and weak arguments",
+      "Schools cultivating inquiry-based habits across middle and senior grades",
+      "Young thinkers solving open-ended challenges collaboratively",
+    ],
+    deliverables: [
+      {
+        title: "Logic & Inquiry Frameworks",
+        description:
+          "Tools for asking better questions and breaking complex problems into steps.",
+      },
+      {
+        title: "Evidence vs. Opinion Labs",
+        description:
+          "Activities that help learners verify claims and evaluate sources.",
+      },
+      {
+        title: "Case & Scenario Challenges",
+        description:
+          "Age-appropriate dilemmas where students weigh trade-offs and outcomes.",
+      },
+      {
+        title: "Reflective Reasoning Guides",
+        description:
+          "Practical checklists students can apply in studies and everyday choices.",
+      },
+    ],
+    process: [
+      {
+        title: "Question & Explore",
+        description:
+          "Present intriguing real-world scenarios that challenge snap judgments.",
+      },
+      {
+        title: "Analyze & Compare",
+        description:
+          "Test ideas using evidence, cause-and-effect mapping and group dialogue.",
+      },
+      {
+        title: "Decide & Explain",
+        description:
+          "Present reasoned conclusions clearly and listen to alternate viewpoints.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What age groups are Critical Thinking workshops designed for?",
+        answer:
+          "Modules are adapted separately for primary, middle and senior school students using age-appropriate scenarios and reasoning games.",
+      },
+    ],
+  },
+  {
+    number: "10",
+    slug: "design-thinking",
+    title: "Design Thinking",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Human-centred creative problem solving—empathy, ideation, rapid prototyping and iteration workshops for students and teams.",
+    seoTitle: "Design Thinking Workshops for Schools & Students",
+    seoDescription:
+      "Hands-on Design Thinking workshops by INPHA teaching empathy, brainstorming, prototyping and creative problem solving for students and schools.",
+    heroHeadline: "Learning to solve real problems with empathy and prototyping.",
+    heroIntro:
+      "INPHA's Design Thinking workshops walk learners through understanding people's real needs, generating bold ideas, building quick prototypes and testing improvements.",
+    audienceTitle: "Hands-on innovation mindset for young makers and classrooms",
+    audienceDescription:
+      "Ideal as school innovation labs (B2B) or weekend/camp student cohorts (B2C), Design Thinking turns passive learners into curious builders.",
+    audiencePoints: [
+      "Students tackling school, community and everyday design challenges",
+      "Schools launching practical innovation and maker initiatives",
+      "Young creators learning how ideas move from sketch to testable model",
+    ],
+    deliverables: [
+      {
+        title: "Empathy & User Observation",
+        description:
+          "Learning how to listen, interview and spot real user pain points.",
+      },
+      {
+        title: "Ideation & Sketching Sprints",
+        description:
+          "Structured brainstorming methods that unlock original solutions.",
+      },
+      {
+        title: "Hands-On Prototyping",
+        description:
+          "Building quick paper, craft or digital mockups to test ideas fast.",
+      },
+      {
+        title: "Feedback & Iteration Showcase",
+        description:
+          "Presenting prototypes, gathering constructive feedback and improving.",
+      },
+    ],
+    process: [
+      {
+        title: "Understand & Define",
+        description:
+          "Observe a real challenge and frame the core problem clearly.",
+      },
+      {
+        title: "Ideate & Prototype",
+        description:
+          "Brainstorm possibilities and build a tangible first model.",
+      },
+      {
+        title: "Test & Refine",
+        description:
+          "Try the prototype with peers and refine based on real reactions.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do students need prior technical skills for Design Thinking?",
+        answer:
+          "No. Design Thinking focuses on observation, creativity and low-barrier prototyping that any student can jump into right away.",
+      },
+    ],
+  },
+  {
+    number: "11",
+    slug: "design-intelligence",
+    title: "Design Intelligence",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Visual literacy, systems awareness, aesthetic judgment and thoughtful creative decision-making across physical and digital experiences.",
+    seoTitle: "Design Intelligence Programs & Visual Literacy Workshops",
+    seoDescription:
+      "Explore INPHA Design Intelligence programs—building visual awareness, systems thinking and creative problem-solving skills for schools and students.",
+    heroHeadline: "Seeing patterns, systems and smart design choices everywhere.",
+    heroIntro:
+      "Design Intelligence trains learners to notice why everyday spaces, tools and digital interfaces work—or fail—and how intentional design improves human experiences.",
+    audienceTitle: "Blending creative observation with smart systems thinking",
+    audienceDescription:
+      "Offered to schools (B2B) and direct student learners (B2C), Design Intelligence connects observation, usability, visual balance and purposeful innovation.",
+    audiencePoints: [
+      "Students curious about product design, architecture, media and tech",
+      "Schools enriching STEM/STEAM learning with real-world design literacy",
+      "Learners developing sharp visual judgment and structured creativity",
+    ],
+    deliverables: [
+      {
+        title: "Visual & Spatial Awareness",
+        description:
+          "Understanding hierarchy, clarity, proportion and user-friendly form.",
+      },
+      {
+        title: "Systems & Experience Mapping",
+        description:
+          "Seeing how components connect inside schools, products and digital apps.",
+      },
+      {
+        title: "Everyday Design Audits",
+        description:
+          "Analyzing objects, signs and interfaces to spot thoughtful improvements.",
+      },
+      {
+        title: "Applied Concept Projects",
+        description:
+          "Guided mini-challenges combining aesthetics with practical function.",
+      },
+    ],
+    process: [
+      {
+        title: "Observe Intentionally",
+        description:
+          "Examine everyday tools, spaces and digital screens with fresh curiosity.",
+      },
+      {
+        title: "Decode Systems",
+        description:
+          "Identify why certain layouts, flows or structures feel effortless.",
+      },
+      {
+        title: "Reimagine & Present",
+        description:
+          "Propose smarter, cleaner solutions and explain the reasoning behind them.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How does Design Intelligence complement Design Thinking?",
+        answer:
+          "While Design Thinking teaches the step-by-step problem-solving process, Design Intelligence sharpens visual judgment, systems awareness and critical evaluation of design quality.",
+      },
+    ],
+  },
+  {
+    number: "12",
+    slug: "debating-skills",
+    title: "Debating Skills",
+    line: "school-student",
+    lineLabel: "School & Student",
+    parentHubHref: "/student",
+    parentHubLabel: "Student Programs",
+    shortDescription:
+      "Structured argumentation, active listening, rebuttal techniques and respectful persuasive speaking for school clubs and students.",
+    seoTitle: "Debating Skills Training & Workshops for Students & Schools",
+    seoDescription:
+      "Build persuasive reasoning, rebuttal agility and respectful confidence with INPHA Debating Skills workshops for schools (B2B) and students (B2C).",
+    heroHeadline: "Building sharp arguments, active listening and poised rebuttals.",
+    heroIntro:
+      "INPHA Debating Skills programs help learners research both sides of an issue, construct logical points, respond calmly under time limits and disagree respectfully.",
+    audienceTitle: "Persuasion grounded in logic, preparation and respect",
+    audienceDescription:
+      "Ideal for school debate clubs and inter-school prep (B2B) as well as direct student cohorts (B2C), turning nervous speakers into thoughtful debaters.",
+    audiencePoints: [
+      "Students preparing for inter-school debates, MUNs and group discussions",
+      "Schools building structured debating societies and speaking culture",
+      "Learners strengthening quick comprehension and calm counter-arguments",
+    ],
+    deliverables: [
+      {
+        title: "Argument & Evidence Structure",
+        description:
+          "Claim-reasoning-evidence frameworks for crisp, persuasive points.",
+      },
+      {
+        title: "Active Listening & Note-Taking",
+        description:
+          "Tracking opponent points quickly to craft relevant rebuttals.",
+      },
+      {
+        title: "Rebuttal & Cross-Questioning",
+        description:
+          "Responding politely and incisively without losing composure.",
+      },
+      {
+        title: "Moderated Practice Debates",
+        description:
+          "Live team rounds with structured scoring and actionable coaching.",
+      },
+    ],
+    process: [
+      {
+        title: "Frame the Motion",
+        description:
+          "Break down debate topics and map strong arguments for both sides.",
+      },
+      {
+        title: "Build & Rebut",
+        description:
+          "Practice timed speeches, counter-arguments and point-of-information drills.",
+      },
+      {
+        title: "Live Round & Review",
+        description:
+          "Compete in friendly moderated rounds with clear facilitator feedback.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can schools book Debating Skills workshops for inter-school competition prep?",
+        answer:
+          "Yes. We run both foundational debating programs for entire classrooms and focused coaching series for school debate clubs.",
+      },
+    ],
+  },
+];
+
+export const allServicesCatalog: ServiceItem[] = [
+  ...servicesCatalog,
+  ...studentSkillServices,
+];
+
 export const schoolStudentServices = servicesCatalog.filter(
   (s) => s.line === "school-student"
 );
@@ -1049,7 +1483,7 @@ export function getServiceHref(service: ServiceItem): string {
 }
 
 export function getServiceBySlug(slug: string): ServiceItem | undefined {
-  return servicesCatalog.find((service) => service.slug === slug);
+  return allServicesCatalog.find((service) => service.slug === slug);
 }
 
 export function getServicesForHubSlug(hubSlug: string): ServiceItem[] {
@@ -1057,12 +1491,12 @@ export function getServicesForHubSlug(hubSlug: string): ServiceItem[] {
   if (hubSlug === "tech") {
     return techCreativeServices;
   }
-  return servicesCatalog.filter((service) => service.parentHubHref === path);
+  return allServicesCatalog.filter((service) => service.parentHubHref === path);
 }
 
 export function getServiceHrefByTitle(title: string): string {
   const normalized = title.trim().toLowerCase();
-  const exact = servicesCatalog.find(
+  const exact = allServicesCatalog.find(
     (s) => s.title.toLowerCase() === normalized
   );
   if (exact) return getServiceHref(exact);
@@ -1077,6 +1511,14 @@ export function getServiceHrefByTitle(title: string): string {
   if (normalized.includes("workshop") || normalized.includes("awareness")) {
     return "/student#specialized-workshops";
   }
+  if (normalized.includes("public speaking")) return "/student#public-speaking";
+  if (normalized.includes("creative writing")) return "/student#creative-writing";
+  if (normalized.includes("critical thinking")) return "/student#critical-thinking";
+  if (normalized.includes("design thinking")) return "/student#design-thinking";
+  if (normalized.includes("design intelligence") || normalized.includes("design inteligence")) {
+    return "/student#design-intelligence";
+  }
+  if (normalized.includes("debating")) return "/student#debating-skills";
   if (normalized.includes("app")) return "/appweb#app-development";
   if (normalized.includes("web")) return "/appweb#web-development";
   if (normalized.includes("video")) return "/creative#video-editing";

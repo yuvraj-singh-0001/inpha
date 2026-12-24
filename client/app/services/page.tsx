@@ -13,6 +13,7 @@ import {
 import {
   getServiceHref,
   schoolStudentServices,
+  studentSkillServices,
   techCreativeServices,
   type ServiceItem,
 } from "../servicesData";
@@ -248,9 +249,21 @@ export default function ServicesPage() {
         items={schoolStudentServices}
       />
 
-      <div className="border-t border-[#dbe7ef] bg-white">
+      <div className="border-t border-[#dbe7ef] bg-[#f7fbfe]">
         <ServiceDetailGrid
           sectionNumber="02"
+          eyebrow="B2B Schools & B2C Student Batches"
+          title="Student Skill & Thinking Labs"
+          description="Specialized skill programs in Public Speaking, Creative Writing, Critical Thinking, Design Thinking, Design Intelligence and Debating Skills."
+          hubHref="/student"
+          hubLabel="Explore Student Programs hub"
+          items={studentSkillServices}
+        />
+      </div>
+
+      <div className="border-t border-[#dbe7ef] bg-white">
+        <ServiceDetailGrid
+          sectionNumber="03"
           eyebrow="Tech & Creative Line"
           title="Tech & Creative Services"
           description="Modern digital products, responsive websites, visual branding and social campaign systems built by one unified team."

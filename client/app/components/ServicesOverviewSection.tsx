@@ -3,6 +3,7 @@ import {
   getServiceHref,
   schoolStudentServices,
   serviceLines,
+  studentSkillServices,
   techCreativeServices,
   type ServiceItem,
 } from "../servicesData";
@@ -218,6 +219,30 @@ export default function ServicesOverviewSection({
               ))}
             </ul>
           </article>
+        </div>
+
+        <div className="mt-5 rounded-[20px] border border-[#dce8f3] bg-white px-5 py-4 shadow-[0_8px_24px_rgba(32,82,125,0.05)] sm:px-7">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-2.5">
+              <span className="rounded-full bg-[#fef6dc] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.12em] text-[#b87a08]">
+                B2B &amp; B2C Skill Labs
+              </span>
+              <span className="text-xs font-semibold text-[#587391]">
+                Core student communication &amp; thinking programs:
+              </span>
+            </div>
+            <div className="flex flex-wrap gap-2">
+              {studentSkillServices.map((skill) => (
+                <Link
+                  key={skill.slug}
+                  href={linkToAnchorOnly ? `#${skill.slug}` : getServiceHref(skill)}
+                  className="rounded-full border border-[#d6e4f2] bg-[#f7fbfe] px-3 py-1 text-xs font-semibold text-[#123c6d] transition hover:border-[#ffad13] hover:bg-[#fffaf0]"
+                >
+                  {skill.title}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { pages } from "./content";
 import {
+  allServicesCatalog,
   getServiceHref,
-  servicesCatalog,
   type ServiceFaq,
   type ServiceItem,
 } from "./servicesData";
@@ -55,6 +55,12 @@ export const organizationJsonLd = {
     "Summer Camp",
     "Winter Camp",
     "Specialized Workshops & Awareness Sessions",
+    "Public Speaking",
+    "Creative Writing",
+    "Critical Thinking",
+    "Design Thinking",
+    "Design Intelligence",
+    "Debating Skills",
     "App Development",
     "Website Development Company",
     "Web Development",
@@ -102,7 +108,7 @@ export function buildCatalogJsonLd(
   };
 }
 
-export const servicesCatalogJsonLd = buildCatalogJsonLd(servicesCatalog);
+export const servicesCatalogJsonLd = buildCatalogJsonLd(allServicesCatalog);
 
 export function buildBreadcrumbJsonLd(
   items: Array<{ name: string; path: string }>
