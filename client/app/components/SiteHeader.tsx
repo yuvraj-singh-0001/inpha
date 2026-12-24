@@ -34,25 +34,25 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-[#dce8f2]/90 bg-white/95 shadow-[0_6px_22px_rgba(39,77,112,0.08)] backdrop-blur-md">
       <div className="mx-auto flex h-16 w-full max-w-[1360px] items-center px-[clamp(16px,4vw,48px)] sm:h-[68px]">
-        <div className="flex w-full items-center justify-between gap-3 xl:gap-6">
+        <div className="flex h-full w-full items-center justify-between gap-3 xl:gap-5">
           <Link
-            className="flex min-w-0 shrink-0 items-center py-0"
+            className="flex h-full min-w-0 shrink-0 items-center py-0"
             href="/"
             aria-label="INPHA home"
           >
             <img
               src="/images/inpha-logo.png"
               alt="INPHA — Empower, Innovate, Elevate"
-              width={948}
-              height={267}
+              width={940}
+              height={259}
               loading="eager"
               decoding="async"
-              className="h-12 w-auto object-contain sm:h-[54px]"
+              className="h-full w-auto object-contain py-[2px]"
             />
           </Link>
 
           <nav
-            className="hidden items-center justify-center gap-5 xl:flex"
+            className="hidden items-center justify-center gap-4 xl:flex 2xl:gap-5"
             aria-label="Primary navigation"
           >
             {navItems.map(([href, label]) => {

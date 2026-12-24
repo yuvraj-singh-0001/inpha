@@ -60,11 +60,12 @@ export default function TestimonialsSection({
               <br />
               and clients say
             </h2>
-            <p className="m-0 text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+            <p className="m-0 max-w-[660px] text-[15px] leading-[1.68] text-[#4a6583] sm:text-[16px]">
+              Real highlights from{" "}
               <strong className="font-semibold text-[#123c6d]">
-                Verified partnerships &amp; client experiences
+                partner schools, parents, and digital brand teams
               </strong>{" "}
-              across schools, parents and digital builds.
+              working with INPHA.
             </p>
           </div>
 
@@ -99,42 +100,54 @@ export default function TestimonialsSection({
         <div
           className={`grid gap-5 ${
             visibleSlots.length === 1
-              ? "max-w-[460px] grid-cols-1"
-              : "grid-cols-3 max-lg:grid-cols-1"
+              ? "max-w-[520px] grid-cols-1"
+              : "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
           }`}
         >
           {visibleSlots.map((slot) => (
             <Link
               key={slot.id}
               href={`/why-choose-us#${slot.id}`}
-              className="group flex flex-col justify-between rounded-[20px] border border-[#e3edf5] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:border-[#ffad13] hover:shadow-[0_14px_34px_rgba(32,82,125,0.1)]"
+              className="group flex flex-col justify-between rounded-[22px] border border-[#ffad13]/80 bg-white p-6 shadow-[0_10px_28px_rgba(235,163,36,0.08)] transition-all duration-300 hover:-translate-y-1 hover:border-[#e59200] hover:shadow-[0_18px_42px_rgba(235,163,36,0.24)] sm:p-7"
             >
               <div>
-                <div className="mb-3 flex items-center justify-between gap-3">
+                <div className="mb-4 flex items-center justify-between gap-3">
                   <span
                     aria-hidden="true"
                     className="font-serif text-4xl font-bold leading-none text-[#ffad13]"
                   >
                     “
                   </span>
-                  <span className="rounded-full bg-[#eef5fc] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-[0.1em] text-[#1d5a96]">
+                  <span
+                    className={`rounded-full px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] ${
+                      slot.category === "Schools"
+                        ? "bg-[#eef5fc] text-[#1d5a96]"
+                        : slot.category === "Parents"
+                          ? "bg-[#e8f8f1] text-[#158454]"
+                          : "bg-[#fff7df] text-[#9a6504]"
+                    }`}
+                  >
                     {slot.category}
                   </span>
                 </div>
 
-                <p className="m-0 border-b border-dashed border-[#d99d3b]/45 pb-3 text-[15px] font-semibold text-[#9a6311]">
-                  {slot.quoteLabel}
-                </p>
-                <p className="mb-0 mt-3 border-b border-dashed border-[#d99d3b]/40 pb-2.5 text-xs text-[#a16c1d]">
-                  {slot.authorLabel}
+                <p className="m-0 text-[15px] font-medium leading-[1.7] text-[#123c6d] sm:text-[15.5px]">
+                  “{slot.quoteLabel}”
                 </p>
               </div>
 
-              <div className="mt-4 flex items-center justify-between gap-2 text-xs">
-                <span className="text-[#607995]">{slot.context}</span>
-                <span className="shrink-0 font-bold text-[#1d5a96] group-hover:translate-x-0.5 transition">
-                  Details →
-                </span>
+              <div className="mt-6 border-t border-[#e8eff6] pt-4">
+                <p className="m-0 text-[14px] font-bold text-[#123c6d]">
+                  {slot.authorLabel}
+                </p>
+                <div className="mt-1.5 flex items-center justify-between gap-2 text-xs">
+                  <span className="leading-snug text-[#4a6583]">
+                    {slot.context}
+                  </span>
+                  <span className="shrink-0 font-bold text-[#1d5a96] transition-transform group-hover:translate-x-0.5">
+                    Details →
+                  </span>
+                </div>
               </div>
             </Link>
           ))}

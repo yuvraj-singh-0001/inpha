@@ -49,26 +49,30 @@ export default function WhyChooseUsPage() {
 
       <TestimonialsSection badgeNumber="02" showFilter={true} />
 
-      <section className="mx-auto max-w-[1240px] px-7 py-14 max-md:px-[22px]">
-        <div className="grid grid-cols-3 gap-5 max-md:grid-cols-1">
+      <section className="mx-auto max-w-[1340px] px-[clamp(16px,4vw,32px)] py-14">
+        <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
           <article
             id="school-principal"
-            className="scroll-mt-24 rounded-2xl border border-[#dbe7ef] bg-white p-6"
+            className="scroll-mt-24 flex flex-col justify-between rounded-[22px] border border-[#dce8f3] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(32,82,125,0.1)]"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
-              For Schools
-            </span>
-            <h2 className="mb-2 mt-2 font-serif text-xl font-bold text-[#123c6d]">
-              School Care Partnerships
-            </h2>
-            <p className="m-0 text-sm leading-relaxed text-[#587391]">
-              Tailored school policy development, interactive teacher training
-              workshops and campus learning environment setup—with post-delivery
-              support.
-            </p>
+            <div>
+              <span className="inline-flex rounded-full bg-[#eef5fc] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
+                For Schools
+              </span>
+              <h2 className="mb-2.5 mt-3 font-serif text-[22px] font-bold text-[#123c6d]">
+                School Care Partnerships
+              </h2>
+              <p className="m-0 text-sm leading-relaxed text-[#4a6583]">
+                <strong className="font-semibold text-[#123c6d]">
+                  School policy development, interactive teacher training
+                </strong>{" "}
+                and campus learning-environment setup—supported on-site &amp;
+                online after delivery.
+              </p>
+            </div>
             <Link
               href="/school"
-              className="mt-4 inline-flex text-xs font-bold text-[#1d5a96] hover:underline"
+              className="mt-5 inline-flex text-xs font-bold text-[#1d5a96] hover:underline"
             >
               Explore School Care →
             </Link>
@@ -76,21 +80,26 @@ export default function WhyChooseUsPage() {
 
           <article
             id="parent-feedback"
-            className="scroll-mt-24 rounded-2xl border border-[#dbe7ef] bg-white p-6"
+            className="scroll-mt-24 flex flex-col justify-between rounded-[22px] border border-[#dce8f3] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(32,82,125,0.1)]"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
-              For Parents &amp; Students
-            </span>
-            <h2 className="mb-2 mt-2 font-serif text-xl font-bold text-[#123c6d]">
-              Student Programs &amp; Camps
-            </h2>
-            <p className="m-0 text-sm leading-relaxed text-[#587391]">
-              Summer camps, winter camps and specialized workshops designed to
-              build curiosity, communication and real-world confidence.
-            </p>
+            <div>
+              <span className="inline-flex rounded-full bg-[#e8f8f1] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#158454]">
+                For Parents &amp; Students
+              </span>
+              <h2 className="mb-2.5 mt-3 font-serif text-[22px] font-bold text-[#123c6d]">
+                Student Programs &amp; Camps
+              </h2>
+              <p className="m-0 text-sm leading-relaxed text-[#4a6583]">
+                <strong className="font-semibold text-[#123c6d]">
+                  Summer camps, winter camps, workshops &amp; skill labs
+                </strong>{" "}
+                built for public speaking, creative thinking, design, and
+                real-world confidence.
+              </p>
+            </div>
             <Link
               href="/student"
-              className="mt-4 inline-flex text-xs font-bold text-[#1d5a96] hover:underline"
+              className="mt-5 inline-flex text-xs font-bold text-[#158454] hover:underline"
             >
               Explore Student Programs →
             </Link>
@@ -98,22 +107,26 @@ export default function WhyChooseUsPage() {
 
           <article
             id="business-client"
-            className="scroll-mt-24 rounded-2xl border border-[#dbe7ef] bg-white p-6"
+            className="scroll-mt-24 flex flex-col justify-between rounded-[22px] border border-[#dce8f3] bg-white p-6 shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition hover:-translate-y-0.5 hover:shadow-[0_14px_34px_rgba(32,82,125,0.1)]"
           >
-            <span className="text-xs font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
-              For Businesses
-            </span>
-            <h2 className="mb-2 mt-2 font-serif text-xl font-bold text-[#123c6d]">
-              Tech &amp; Creative Execution
-            </h2>
-            <p className="m-0 text-sm leading-relaxed text-[#587391]">
-              App development, web development, video editing, graphic design,
-              logo design and social media campaigns without juggling multiple
-              vendors.
-            </p>
+            <div>
+              <span className="inline-flex rounded-full bg-[#fff7df] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.12em] text-[#9a6504]">
+                For Businesses
+              </span>
+              <h2 className="mb-2.5 mt-3 font-serif text-[22px] font-bold text-[#123c6d]">
+                Tech &amp; Creative Execution
+              </h2>
+              <p className="m-0 text-sm leading-relaxed text-[#4a6583]">
+                <strong className="font-semibold text-[#123c6d]">
+                  App development, website design, video editing, graphic &amp;
+                  logo design
+                </strong>{" "}
+                plus social media campaigns—all from one creative tech team.
+              </p>
+            </div>
             <Link
               href="/tech"
-              className="mt-4 inline-flex text-xs font-bold text-[#1d5a96] hover:underline"
+              className="mt-5 inline-flex text-xs font-bold text-[#b87a08] hover:underline"
             >
               Explore Tech &amp; Creative →
             </Link>

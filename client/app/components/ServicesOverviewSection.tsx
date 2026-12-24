@@ -373,7 +373,7 @@ export default function ServicesOverviewSection({
             <article
               ref={card1Ref}
               style={card1Style}
-              className={`flex h-full w-full flex-col justify-between rounded-[24px] border-2 border-[#b7d4ef] bg-white p-6 shadow-[0_12px_30px_rgba(32,82,125,0.08)] transition-[border-color] hover:border-[#2e79bd] sm:p-7 lg:p-8 md:col-start-1 md:row-start-1 md:z-10 ${
+              className={`flex h-full w-full flex-col justify-between rounded-[24px] border-2 border-[#b7d4ef] bg-white p-6 shadow-[0_12px_30px_rgba(32,82,125,0.08)] sm:p-7 lg:p-8 md:col-start-1 md:row-start-1 md:z-10 ${
                 isDesktopStage && easedOverlap > 0.65 ? "pointer-events-none" : ""
               }`}
             >
@@ -445,7 +445,7 @@ export default function ServicesOverviewSection({
             <article
               ref={card2Ref}
               style={card2Style}
-              className={`flex h-full w-full flex-col justify-between rounded-[24px] border-2 border-[#f0cf85] bg-white p-6 shadow-[0_12px_32px_rgba(32,82,125,0.12)] transition-[border-color] hover:border-[#ffad13] sm:p-7 lg:p-8 md:col-start-1 md:row-start-1 md:z-20 ${
+              className={`flex h-full w-full flex-col justify-between rounded-[24px] border-2 border-[#f0cf85] bg-white p-6 shadow-[0_12px_32px_rgba(32,82,125,0.12)] sm:p-7 lg:p-8 md:col-start-1 md:row-start-1 md:z-20 ${
                 isDesktopStage && easedOverlap < 0.35 ? "pointer-events-none" : ""
               }`}
             >

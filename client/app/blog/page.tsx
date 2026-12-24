@@ -20,27 +20,29 @@ export default function BlogPage() {
         }}
       />
 
-      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] to-[#eaf5fb] px-[clamp(16px,4vw,28px)] pb-[clamp(36px,5svh,64px)] pt-[clamp(32px,5svh,64px)] text-center">
+      <section className="border-b border-[#dbe7ef] bg-gradient-to-br from-[#f7fbfe] via-[#eef6fc] to-[#fffaf0] px-[clamp(16px,4vw,32px)] pb-[clamp(32px,5svh,56px)] pt-[clamp(28px,5svh,56px)] text-center">
         <nav
           aria-label="Breadcrumb"
-          className="mx-auto mb-6 flex max-w-[900px] justify-center gap-2 text-sm text-[#607995]"
+          className="mx-auto mb-5 flex max-w-[900px] flex-wrap justify-center gap-2 text-xs font-medium text-[#587391] sm:text-sm"
         >
           <Link className="underline-offset-4 hover:underline" href="/">
             Home
           </Link>
           <span aria-hidden="true">/</span>
-          <span aria-current="page">Blog</span>
+          <span aria-current="page" className="text-[#123c6d]">
+            Blog
+          </span>
         </nav>
 
-        <p className="mb-3 text-[11px] font-bold uppercase tracking-[0.2em] text-[#e9a323]">
-          INPHA / BLOG
-        </p>
-        <h1 className="mx-auto max-w-[820px] font-serif text-[clamp(38px,5.2vw,66px)] font-bold leading-[1.03] tracking-[-.04em] text-[#123c6d]">
-          Ideas for parenting, education, branding and tech.
+        <h1 className="mx-auto max-w-[820px] font-serif text-[clamp(32px,4.8vw,58px)] font-bold leading-[1.06] tracking-[-.03em] text-[#123c6d]">
+          Practical ideas for schools, parents, and growing brands.
         </h1>
-        <p className="mx-auto mb-0 mt-5 max-w-[640px] text-[17px] leading-[1.7] text-[#587391]">
-          Practical guides from the INPHA team—covering school policies,
-          student camps, brand systems, and web &amp; app planning.
+        <p className="mx-auto mb-0 mt-4 max-w-[660px] text-[15.5px] leading-[1.7] text-[#4a6583] sm:text-[17px]">
+          Simple, easy-to-read guides from the INPHA team on{" "}
+          <strong className="font-semibold text-[#123c6d]">
+            school care, student camps, branding, websites, and apps
+          </strong>
+          .
         </p>
       </section>
 
