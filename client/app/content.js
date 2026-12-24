@@ -1,7 +1,7 @@
 export const pages = {
   home: {
-    title: "School Support, Summer Camps, App & Website Development Company",
-    description: "INPHA is a school support, student summer & winter camp, and app & website development company offering school policy development, teacher training, campus setup, custom apps, websites, video editing, graphic design, logo design and social media campaigns.",
+    title: "School Support, Summer Camps, App & Web Development",
+    description: "School policy development, teacher training, campus setup, student summer & winter camps, plus custom app, website & creative design. Book a free consultation.",
     sections: [
       ["School Care", "Practical support for schools, teachers and learning environments."],
       ["Student Programs", "Purposeful summer camps, winter camps and workshops for students."],
@@ -9,43 +9,43 @@ export const pages = {
     ],
   },
   about: {
-    title: "About INPHA",
-    description: "Learn about the thinking and people behind INPHA.",
+    title: "About INPHA — Education, Tech & Creative Partner",
+    description: "Meet INPHA—one integrated team delivering school policy support, teacher training, student skill camps, custom apps, responsive websites and brand design.",
     sections: [["Our approach", "We connect education, creativity and technology around real human needs."], ["What matters", "Clear communication, thoughtful work and solutions that are useful in the real world."]],
   },
   services: {
-    title: "All 12 Services — School & Student, Tech & Creative",
-    description: "Explore INPHA's 12 services: school policy development, teacher training, campus environment setup, summer and winter camps, workshops, app development, web development, video editing, graphic design, logo design and social media campaign management.",
+    title: "School Care, Camps, App & Web Services",
+    description: "Explore INPHA services: school policies, teacher training, campus setup, summer & winter camps, skill labs, app & website development, video, graphic & logo design.",
     sections: [["School & Student", "Policy development, teacher training, campus setup, summer & winter camps, and specialized workshops."], ["Tech & Creative", "App development, web development, video editing, graphic design, logo design and social media campaign management."]],
   },
   school: {
-    title: "School Support Services, Policy Development & Teacher Training",
-    description: "Practical school support for learning communities, including school policy development, teacher training workshops, campus and environment setup, and student workshops.",
+    title: "School Policy, Teacher Training & Campus Setup",
+    description: "Institutional school support services: practical school policy development, interactive teacher training workshops and classroom campus setup, on-site & online.",
     sections: [["Policy development", "Build clear and practical school policies."], ["Teacher training", "Support teachers with focused training and workshops."], ["Campus & environment", "Create environments where children can learn comfortably."]],
   },
   student: {
-    title: "Student Programs, Camps, Public Speaking, Writing, Thinking & Debating",
-    description: "B2B school programs and B2C student batches including summer camps, winter camps, workshops, public speaking, creative writing, critical thinking, design thinking, design intelligence and debating skills.",
+    title: "Summer & Winter Camps, Speaking & Skill Labs",
+    description: "Student summer camps, winter camps, safety workshops, public speaking, creative writing, critical & design thinking and debating classes for schools & students.",
     sections: [["Explore", "Hands-on camps and workshops for curiosity and confidence."], ["Create", "Creative writing, design thinking and design intelligence labs."], ["Communicate", "Public speaking, critical thinking and debating skills."]],
   },
   tech: {
-    title: "App Development & Website Development Company | Tech Solutions",
-    description: "Partner with INPHA as your app development and website development company—building custom mobile apps, fast responsive websites, video editing, graphic design, logo design and social media campaigns.",
+    title: "App Development & Website Development Company",
+    description: "Custom mobile app development, fast SEO-ready website design, video editing, graphic design, logo design and social media campaign management by INPHA.",
     sections: [["Digital products", "Plan and build reliable mobile and web applications."], ["Web presence", "Responsive websites engineered for speed and search visibility."], ["Creative technology", "Video, graphic design, logo design and social media support."]],
   },
   appweb: {
-    title: "App Development & Website Development Company for Businesses & Schools",
-    description: "Custom mobile app development, responsive website development, business portals and web applications built by INPHA around your users and growth goals.",
+    title: "Custom App & Responsive Website Development",
+    description: "Build custom Android & iOS apps, fast SEO-ready responsive websites, school portals and web apps designed for high client leads and smooth UX.",
     sections: [["Discover", "Understand the problem before writing the solution."], ["Build", "Create responsive, maintainable and SEO-ready websites and apps."], ["Improve", "Measure, learn and keep making the experience better."]],
   },
   creative: {
-    title: "Video Editing, Graphic Design & Logo Design Services",
-    description: "Creative studio services for businesses and schools, including video editing, graphic design, posters, brochures and custom logo design.",
+    title: "Video Editing, Graphic & Logo Design Studio",
+    description: "Professional event & reel video editing, school brochures, admission posters, social graphics and custom logo design built for growing schools & brands.",
     sections: [["Video editing", "Event videos, promotional videos and reels."], ["Graphic design", "Posters, social content and brochures."], ["Logo design", "A considered identity for your next chapter."]],
   },
   social: {
-    title: "Social Media Template Design & Campaign Management",
-    description: "Reusable social media templates, content planning, page management and targeted campaigns for businesses and learning communities.",
+    title: "Social Media Templates & Campaign Management",
+    description: "Consistent social media templates, content calendars, page management and targeted admissions or lead-generation campaigns for schools and businesses.",
     sections: [["Content planning", "Plan content with a clear purpose."], ["Page management", "Keep your channels consistent and useful."], ["Campaigns", "Create campaigns around the people you want to reach."]],
   },
   portfolio: {
@@ -59,8 +59,8 @@ export const pages = {
     sections: [["Leadership", "A thoughtful team focused on meaningful outcomes."], ["Education", "People who understand learning and development."], ["Technology & creative", "Builders and makers who care about the details."]],
   },
   blog: {
-    title: "Ideas for learning, building and growing.",
-    description: "INPHA articles about parenting, education, branding and technology.",
+    title: "Education, Camps, Branding & Tech Guides",
+    description: "Practical articles from INPHA on school policy frameworks, student summer camps, responsive websites, custom apps and school brand growth.",
     sections: [["Featured ideas", "Useful perspectives for parents, educators and businesses."], ["Education", "Thoughts on learning and development."], ["Technology", "Practical ideas for building better digital experiences."]],
   },
   article: {
@@ -69,13 +69,13 @@ export const pages = {
     sections: [["Article content", "Article copy will appear here once the final content is supplied."], ["Keep reading", "Explore more ideas from INPHA."]],
   },
   why: {
-    title: "Why choose INPHA",
-    description: "A thoughtful partner for education, technology and creative work.",
+    title: "Why Choose INPHA — Schools, Parents & Brands",
+    description: "Discover why schools, parents and businesses trust INPHA for school policy & training, student camps, custom app & web development and dedicated follow-up.",
     sections: [["Human first", "We start with people, not assumptions."], ["One connected team", "Education, technology and creative thinking in one place."], ["Built for clarity", "Simple communication and purposeful delivery."]],
   },
   contact: {
-    title: "Get in touch",
-    description: "Tell INPHA what you are building, learning or trying to improve.",
+    title: "Free Consultation — School, Camp & Tech Enquiry",
+    description: "Book a free consultation with INPHA for school policy development, teacher training, campus setup, student camps, app development, website or creative design.",
     sections: [["Start a conversation", "Choose school care, student programs, technology or creative services."], ["Enquiry form", "Share your name, contact details and what you need help with."]],
   },
   thanks: {

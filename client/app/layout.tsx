@@ -16,21 +16,32 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "School Support, Summer Camps, App & Website Development Company | INPHA",
+    default: "School Support, Summer Camps, App & Web Development | INPHA",
     template: "%s | INPHA",
   },
   description:
-    "INPHA is an education & technology partner offering school policy development, teacher training, campus setup, summer camps, winter camps, workshops, app development, website development, video editing, graphic design, logo design and social media management.",
+    "School policy development, teacher training, campus setup, student summer & winter camps, plus custom app, website & creative design. Book a free consultation.",
   openGraph: {
     type: "website",
     siteName: "INPHA",
-    title: "School Support, Summer Camps, App & Website Development Company | INPHA",
+    title: "School Support, Summer Camps, App & Web Development | INPHA",
     description:
-      "School support, student summer & winter camps, and custom app & website development services under one roof.",
+      "School support, student summer & winter camps, skill labs, and custom app, website & brand design services under one roof.",
     url: SITE_URL,
     locale: "en_IN",
+    images: [
+      {
+        url: `${SITE_URL}/images/school-campus-planning.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "INPHA — School Support, Summer Camps, App & Web Development",
+      },
+    ],
   },
-  twitter: { card: "summary" },
+  twitter: {
+    card: "summary_large_image",
+    images: [`${SITE_URL}/images/school-campus-planning.jpg`],
+  },
   ...(process.env.GOOGLE_SITE_VERIFICATION
     ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
     : {}),

@@ -22,9 +22,13 @@ export async function generateMetadata({
     return { title: "Article not found", robots: { index: false, follow: true } };
   }
   const canonical = `${SITE_URL}/blog/${article.slug}`;
+  const ogImageUrl = `${SITE_URL}/images/school-campus-planning.jpg`;
+
   return {
     title: article.title,
     description: article.excerpt,
+    keywords: [article.category, "INPHA", article.title],
+    authors: [{ name: "INPHA", url: SITE_URL }],
     alternates: { canonical },
     openGraph: {
       type: "article",
@@ -33,6 +37,23 @@ export async function generateMetadata({
       description: article.excerpt,
       url: canonical,
       locale: "en_IN",
+      images: [{ url: ogImageUrl, width: 1200, height: 630, alt: article.title }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: article.title,
+      description: article.excerpt,
+      images: [ogImageUrl],
+    },
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        "max-snippet": -1,
+        "max-image-preview": "large",
+      },
     },
   };
 }
@@ -62,6 +83,7 @@ export default async function BlogDetailPage({
     headline: article.title,
     description: article.excerpt,
     articleSection: article.category,
+    image: `${SITE_URL}/images/school-campus-planning.jpg`,
     url: `${SITE_URL}/blog/${article.slug}`,
     publisher: {
       "@type": "Organization",

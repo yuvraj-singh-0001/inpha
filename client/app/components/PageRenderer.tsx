@@ -9,7 +9,7 @@ import ServicesOverviewSection from "./ServicesOverviewSection";
 import TestimonialsSection from "./TestimonialsSection";
 import WhyChooseSection from "./WhyChooseSection";
 import { pageLayouts, pages } from "../content";
-import { servicesCatalogJsonLd, SITE_URL, websiteJsonLd } from "../seo";
+import { homepageFaqJsonLd, servicesCatalogJsonLd, SITE_URL, websiteJsonLd } from "../seo";
 import { getServiceHrefByTitle, servicesCatalog } from "../servicesData";
 
 const sectionStyle = "mx-auto max-w-[1184px] px-[clamp(16px,4vw,28px)] py-[clamp(36px,6svh,76px)]";
@@ -92,6 +92,12 @@ export function LandingPage() {
       type="application/ld+json"
       dangerouslySetInnerHTML={{
         __html: JSON.stringify(servicesCatalogJsonLd).replace(/</g, "\\u003c"),
+      }}
+    />
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{
+        __html: JSON.stringify(homepageFaqJsonLd).replace(/</g, "\\u003c"),
       }}
     />
     <Hero />
