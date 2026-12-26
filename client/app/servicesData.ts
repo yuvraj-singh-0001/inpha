@@ -1479,6 +1479,9 @@ export const techCreativeServices = servicesCatalog.filter(
 );
 
 export function getServiceHref(service: ServiceItem): string {
+  if (service.line === "tech-creative") {
+    return `/tech/${service.slug}`;
+  }
   return `${service.parentHubHref}#${service.slug}`;
 }
 
@@ -1519,15 +1522,15 @@ export function getServiceHrefByTitle(title: string): string {
     return "/student#design-intelligence";
   }
   if (normalized.includes("debating")) return "/student#debating-skills";
-  if (normalized.includes("app")) return "/appweb#app-development";
-  if (normalized.includes("web")) return "/appweb#web-development";
-  if (normalized.includes("video")) return "/creative#video-editing";
+  if (normalized.includes("app")) return "/tech/app-development";
+  if (normalized.includes("web")) return "/tech/web-development";
+  if (normalized.includes("video")) return "/tech/video-editing";
   if (normalized.includes("graphic") || normalized.includes("poster") || normalized.includes("brochure")) {
-    return "/creative#graphic-design";
+    return "/tech/graphic-design";
   }
-  if (normalized.includes("logo")) return "/creative#logo-design";
+  if (normalized.includes("logo")) return "/tech/logo-design";
   if (normalized.includes("social") || normalized.includes("campaign") || normalized.includes("template")) {
-    return "/social#social-media-management";
+    return "/tech/social-media-management";
   }
   return "/services";
 }

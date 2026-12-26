@@ -12,14 +12,12 @@ import {
 import { getServiceHref, getServicesForHubSlug } from "../servicesData";
 
 const serviceSlugs = [
-  "tech",
   "appweb",
   "creative",
   "social",
 ] as const;
 
 const hubLabels: Record<(typeof serviceSlugs)[number], string> = {
-  tech: "Tech Solutions",
   appweb: "App & Web Development",
   creative: "Creative Studio",
   social: "Social Media Management",

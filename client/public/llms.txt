@@ -25,11 +25,14 @@ URL: https://inpha.in/student
 - **Winter Camp (Games, Chess, Leadership & Warm-up Safety)** (`/student#winter-camp`): Compact 3-to-7 day winter camps blending basketball team passes, court relays, indoor chess tournaments, team leadership sprints, winter stage skits, and cold-weather warm-up safety.
 - **School Annual Function, Safe Fun Fair & Activity Bootcamp** (`/student#annual-function-carnival`): Complete campus fest & annual day setup combining activity-with-safety stalls, mini bootcamps, family-friendly DJ/stage activities, and hygienic fresh juice, cold coffee & snack counters.
 
-### 3. Tech & Creative Solutions — Apps, Websites, Video, Design & Social Media (B2B & B2C)
+### 3. Tech & Creative Solutions — Standalone Service Pages (B2B & B2C)
 URL: https://inpha.in/tech
-- **Custom App & Responsive Website Development** (`/appweb`): Custom Android & iOS mobile apps, fast SEO-ready responsive websites, school portals, and business web platforms.
-- **Creative Studio — Video Editing, Graphic & Logo Design** (`/creative`): Event and promo reels, school brochures, admission posters, social graphics, and complete logo/brand identity systems.
-- **Social Media Templates & Campaign Management** (`/social`): Branded social templates, content calendars, page management, and school admission / business lead campaigns.
+- **App Development** (`/tech/app-development`): Custom Android, iOS, web apps, UI/UX flows, and school/business admin portals.
+- **Web Development** (`/tech/web-development`): Fast, mobile-first, responsive SEO websites engineered for Google and AI search visibility.
+- **Video Editing** (`/tech/video-editing`): Instagram Reels, YouTube Shorts, promotional brand explainers, and school Annual Day/camp highlights.
+- **Graphic Design** (`/tech/graphic-design`): Admissions brochures, event posters, standees, pitch decks, and print/digital collateral.
+- **Logo Design** (`/tech/logo-design`): Custom logo marks, school crest modernizations, color/font rules, and complete vector SVG/EPS/PDF brand kits.
+- **Social Media Template Design & Campaign Management** (`/tech/social-media-management`): Reusable branded templates, content calendars, and admissions or lead campaigns across Instagram, Facebook, LinkedIn, and YouTube.
 
 ## Key Navigation URLs
 - Home: https://inpha.in/

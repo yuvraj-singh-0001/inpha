@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogArticles } from "./blogData";
 import { SITE_URL } from "./seo";
+import { techStandaloneSpecs } from "./tech/techDetails";
 
 const LAST_UPDATED = new Date("2026-12-26T00:00:00.000Z");
 
@@ -9,6 +10,7 @@ const highPriorityHubs = new Set([
   "school",
   "student",
   "tech",
+  ...techStandaloneSpecs.map((item) => `tech/${item.slug}`),
   "appweb",
   "creative",
   "social",
@@ -20,6 +22,7 @@ const indexablePaths = [
   "school",
   "student",
   "tech",
+  ...techStandaloneSpecs.map((item) => `tech/${item.slug}`),
   "appweb",
   "creative",
   "social",
