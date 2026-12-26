@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Link from "next/link";
 import LeadConversionSection from "../components/LeadConversionSection";
 import {
@@ -14,23 +15,23 @@ export const metadata: Metadata = pageMetadata("student");
 interface PriorityProgramSection {
   id: string;
   title: string;
-  lead: string;
+  lead: ReactNode;
   listTitle: string;
   points: Array<{ label: string; detail: string }>;
   enquireSlug: string;
   enquireLabel: string;
-  images: Array<{ src: string; alt: string }>;
+  images: Array<{ src: string; alt: string; objectPos?: string }>;
   imageOnLeft: boolean;
   bgClass: string;
-  benefits: Array<{ title: string; desc: string }>;
+  benefits: Array<{ title: string; points: string[] }>;
 }
 
 const prioritySections: PriorityProgramSection[] = [
   {
     id: "public-speaking",
     title: "Public Speaking",
-    lead: "Practical stage confidence and communication training for schools (B2B), colleges, and individual students (B2C)—turning quiet hesitation into clear voice projection, poised body language, and natural speaking.",
-    listTitle: "What is included in Public Speaking",
+    lead: "Having knowledge and good marks is not enough if a student cannot speak up. Too often, capable learners stay silent in school assemblies, before parents, in interviews, or in public spaces—losing confidence and opportunities simply because stage fear holds their voice back.",
+    listTitle: "Our Solution — How INPHA builds confident speakers",
     points: [
       {
         label: "Stage Presence & Body Language",
@@ -61,44 +62,63 @@ const prioritySections: PriorityProgramSection[] = [
     bgClass: "bg-white border-b border-[#dbe7ef]",
     benefits: [
       {
-        title: "No More Stage Fear",
-        desc: "Students step up to microphones for assemblies, speeches, and interviews calmly.",
+        title: "For Students (Real-Life Confidence)",
+        points: [
+          "Speaks up in class instead of staying silent even when knowing the answer",
+          "Handles morning assemblies, competitions & mic moments calmly",
+          "Overcomes shaky voice & hesitation with steady eye contact",
+        ],
       },
       {
-        title: "Clear Everyday Voice",
-        desc: "Learners express thoughts politely and clearly in classrooms and at home.",
+        title: "For Schools & Colleges",
+        points: [
+          "More students willingly anchor, present & participate in campus events",
+          "Livelier two-way classroom discussions instead of one-way silence",
+          "Noticeably stronger student confidence during inter-school shows",
+        ],
       },
       {
-        title: "Supportive Safe Practice",
-        desc: "Small encouraging drills help shy learners speak without feeling judged.",
+        title: "For Parents at Home",
+        points: [
+          "Children share school ideas clearly at home instead of one-word replies",
+          "Comfortable polite speaking in front of guests, relatives & elders",
+          "Parents see visible personality growth alongside academic marks",
+        ],
       },
       {
-        title: "Schools & Personal Batches",
-        desc: "Delivered inside school periods, college workshops, or open parent cohorts.",
+        title: "Future & Career Advantage",
+        points: [
+          "Early readiness for viva exams, college admissions & scholarship interviews",
+          "Clear voice leadership habits that help across every profession later",
+        ],
       },
     ],
   },
   {
     id: "specialized-workshops",
     title: "Specialized Workshops & Awareness Sessions",
-    lead: "Action-oriented real-life safety and wellbeing workshops for students, parents, and educators—covering practical emergency skills and digital safety outside textbook chapters.",
-    listTitle: "What is included in Safety & Awareness Workshops",
+    lead: "Today's students spend hours memorizing textbooks, leaving very little time for practical life skills. Without real-world exposure to digital safety, mental well-being, teamwork, and everyday emergencies, children risk falling behind in self-reliance. We don't just teach theory—our team demonstrates everything live and sets real-life problems so students solve challenges on time by themselves.",
+    listTitle: "Our Solution — Live action, not just theory",
     points: [
       {
-        label: "First Aid & Basic CPR Training",
-        detail: "Hands-on demonstrations on staying calm and helping safely in basic emergencies.",
+        label: "Live Practical Demonstrations (Not Just Theory)",
+        detail: "Trained facilitators show every safety and communication habit live—no boring one-way lectures.",
       },
       {
-        label: "Fire Safety & Campus Drills",
-        detail: "Recognizing fire hazards and practicing calm, organized evacuation.",
+        label: "On-Time Real-Life Problem Solving",
+        detail: "Students face realistic everyday situations and work out calm, practical solutions themselves on the spot.",
       },
       {
-        label: "Digital Footprint & Cyber Safety",
-        detail: "Healthy screen limits, online privacy awareness, and smart social conduct.",
+        label: "First Aid, CPR & Fire Safety Drills",
+        detail: "Hands-on practice recognizing hazards, helping safely, and keeping panic-free during emergencies.",
       },
       {
-        label: "Wellbeing, Focus & Peer Care",
-        detail: "Age-appropriate sessions on empathy, study habits, and emotional balance.",
+        label: "Digital Safety & Cyber Awareness",
+        detail: "Real scenarios teaching online privacy, stranger/scam caution, and healthy screen balance.",
+      },
+      {
+        label: "Mental Well-Being & Exam Confidence",
+        detail: "Practical teamwork and emotional-care exercises helping students handle stress with self-reliance.",
       },
     ],
     enquireSlug: "specialized-workshops",
@@ -107,54 +127,75 @@ const prioritySections: PriorityProgramSection[] = [
       {
         src: "/images/workshop-digital-safety.jpg",
         alt: "INPHA digital footprint and online safety workshop for school students",
+        objectPos: "object-[center_62%]",
       },
       {
         src: "/images/workshop-first-aid-cpr.jpg",
         alt: "Hands-on First Aid and CPR awareness workshop by INPHA",
+        objectPos: "object-center",
       },
     ],
     imageOnLeft: true,
     bgClass: "bg-[#fbfdff] border-b border-[#dbe7ef]",
     benefits: [
       {
-        title: "Real Emergency Confidence",
-        desc: "Students practice practical safety habits rather than memorizing theory.",
+        title: "For Students (Practical Safety)",
+        points: [
+          "Knows basic first-aid steps instead of panicking around small injuries",
+          "Practices calm fire-safety exit habits rather than crowding corridors",
+          "Recognizes online traps, stranger risks & unhealthy mobile habits early",
+        ],
       },
       {
-        title: "Smart Online Boundaries",
-        desc: "Children learn responsible technology use and digital risks early.",
+        title: "For Schools & Colleges",
+        points: [
+          "Builds a proactive safety-first campus culture teachers & staff trust",
+          "Supports mandatory safety awareness standards with real drills",
+          "Reduces cyberbullying and peer issues through guided open dialogue",
+        ],
       },
       {
-        title: "Campus & Family Alignment",
-        desc: "Optional parent-teacher briefings keep home and school habits consistent.",
+        title: "For Parents & Families",
+        points: [
+          "Real peace of mind knowing your child knows everyday safety basics",
+          "Better digital & screen discipline at home without constant arguments",
+          "Optional parent briefings keep home rules aligned with school lessons",
+        ],
       },
       {
-        title: "Tailored by Grade & College",
-        desc: "Separate practical sessions for primary, middle, senior schools, and colleges.",
+        title: "Lifelong Everyday Habits",
+        points: [
+          "Equips students to help a friend, family member or bystander calmly",
+          "Turns textbook safety rules into muscle-memory awareness for life",
+        ],
       },
     ],
   },
   {
     id: "critical-thinking",
     title: "Critical Thinking",
-    lead: "Independent reasoning, logical inquiry, and real-world problem solving for classrooms and young learners—helping students ask sharper questions and look beyond memorized notes.",
-    listTitle: "What is included in Critical Thinking",
+    lead: "Today's students spend hours memorizing textbook answers, leaving very little practice for real-world reasoning. Outside the exam hall, learners often follow peer pressure, believe surface claims, or freeze before unfamiliar problems. We don't just teach theory—our facilitators set live real-life dilemmas so students question facts and reach clear solutions on time by themselves.",
+    listTitle: "Our Solution — Live reasoning, not rote memorizing",
     points: [
       {
-        label: "Logic & Inquiry Frameworks",
-        detail: "Asking stronger 'why' and 'how' questions to break complex issues into steps.",
+        label: "Live Real-Life Dilemma Solving (Not Just Theory)",
+        detail: "Students face realistic everyday situations and work out clear, logical solutions themselves on the spot.",
       },
       {
-        label: "Fact vs. Opinion Evaluation",
-        detail: "Practical exercises helping learners verify claims and spot hidden bias.",
+        label: "Asking Stronger 'Why' & 'How' Questions",
+        detail: "Moving beyond copying textbook notes to breaking complex questions into simple, solvable steps.",
       },
       {
-        label: "Real-World Dilemma Challenges",
-        detail: "Age-fit group scenarios where students weigh trade-offs calmly.",
+        label: "Fact vs. Opinion & Misinformation Checks",
+        detail: "Hands-on drills spotting weak claims, online rumors, and hidden assumptions before reacting.",
       },
       {
-        label: "Everyday Decision Habits",
-        detail: "Simple thinking checklists students apply across studies and daily choices.",
+        label: "Timed Trade-Off & Decision Challenges",
+        detail: "Collaborative problem rounds weighing pros, cons, and consequences calmly under time limits.",
+      },
+      {
+        label: "Everyday Academic & Life Frameworks",
+        detail: "Practical reasoning habits students apply directly in unseen exam questions and daily life.",
       },
     ],
     enquireSlug: "critical-thinking",
@@ -169,44 +210,62 @@ const prioritySections: PriorityProgramSection[] = [
     bgClass: "bg-white border-b border-[#dbe7ef]",
     benefits: [
       {
-        title: "Beyond Rote Answers",
-        desc: "Students understand cause and effect instead of blindly repeating textbook lines.",
+        title: "For Students (True Clarity)",
+        points: [
+          "Understands why an answer works instead of blindly cramming notes",
+          "Breaks unfamiliar math, science & life problems into clear logical steps",
+          "Spots fake claims, peer pressure & rumors before blindly reacting",
+        ],
       },
       {
-        title: "Better Exam & Interview Reasoning",
-        desc: "Logical framing improves comprehension, science reasoning, and olympiads.",
+        title: "For Schools & Classrooms",
+        points: [
+          "Higher performance in unseen comprehension, case-study & board questions",
+          "Curious students ask thoughtful questions that energize every lesson",
+          "Stronger school readiness for olympiads & competitive reasoning",
+        ],
       },
       {
-        title: "Calm Independent Judgment",
-        desc: "Learners verify facts before reacting to peer pressure or online claims.",
+        title: "For Parents at Home",
+        points: [
+          "Children make calmer, more responsible daily choices on their own",
+          "Less homework stress because concepts actually click instead of rote-copying",
+        ],
       },
       {
-        title: "School Labs & Youth Cohorts",
-        desc: "Available as weekly school enrichment or focused weekend student batches.",
+        title: "Real-World Decision Edge",
+        points: [
+          "Prepares students for entrance aptitude tests & college coursework",
+          "Builds independent judgment that stays useful well beyond school",
+        ],
       },
     ],
   },
   {
     id: "debating-skills",
     title: "Debating Skills",
-    lead: "Structured argumentation, active listening, and respectful rebuttal coaching for school debate clubs, inter-school competitions, colleges, and individual students.",
-    listTitle: "What is included in Debating Skills",
+    lead: "In classrooms, college discussions, and life, having the right idea means little if a student freezes under counter-questions or loses calm when someone disagrees. Without real practice, thoughtful voices get talked over and miss leadership opportunities. We don't teach debate rules from books—we run live timed rounds where students build arguments and defend them on time by themselves.",
+    listTitle: "Our Solution — Live debate action, not textbook notes",
     points: [
       {
-        label: "Claim, Reasoning & Evidence",
-        detail: "Clear frameworks turning scattered thoughts into persuasive arguments.",
+        label: "Live Moderated Debate Rounds (Zero Boring Theory)",
+        detail: "Students speak, listen, and test ideas in timed team rounds guided live by facilitators.",
       },
       {
-        label: "Active Listening & Note-Taking",
-        detail: "Tracking opponent points carefully to build crisp, relevant responses.",
+        label: "On-Time Rebuttal & Counter-Questioning",
+        detail: "Quick response drills teaching learners to answer tough questions calmly without freezing.",
       },
       {
-        label: "Calm Rebuttals & Cross-Questions",
-        detail: "Disagreeing respectfully and thinking sharply under timed rounds.",
+        label: "Claim, Reasoning & Evidence Structure",
+        detail: "Turning scattered points into structured, persuasive arguments instead of loud shouting.",
       },
       {
-        label: "Moderated Practice Debates",
-        detail: "Live team debate rounds with clear scoring and facilitator coaching.",
+        label: "Active Listening & Point-Tracking Habits",
+        detail: "Listening carefully to opposing views and responding thoughtfully with respect.",
+      },
+      {
+        label: "MUN, Inter-School & Group Discussion Prep",
+        detail: "Practical stage coaching for debate clubs, Model UNs, college interviews, and leadership roles.",
       },
     ],
     enquireSlug: "debating-skills",
@@ -221,85 +280,583 @@ const prioritySections: PriorityProgramSection[] = [
     bgClass: "bg-[#fbfdff] border-b border-[#dbe7ef]",
     benefits: [
       {
-        title: "Respectful Disagreement",
-        desc: "Teaches students how to defend an idea calmly without interrupting or shouting.",
+        title: "For Students (Composed Voice)",
+        points: [
+          "Defends an opinion with facts & logic instead of shouting or giving up",
+          "Thinks clearly on the spot when questioned by teachers or judges",
+          "Learns how to research both sides of a topic fairly before speaking",
+        ],
       },
       {
-        title: "MUN & Competition Ready",
-        desc: "Prepares learners strongly for inter-school debates, MUNs, and group discussions.",
+        title: "For Schools & Colleges",
+        points: [
+          "Builds strong school debate clubs & confident inter-school / MUN teams",
+          "Encourages respectful academic dialogue across diverse viewpoints",
+        ],
       },
       {
-        title: "Two-Sided Perspective",
-        desc: "Students practice researching both for and against a motion objectively.",
+        title: "For Parents & Family Life",
+        points: [
+          "Better listening habits—children respond thoughtfully instead of arguing",
+          "Visible maturity in organizing thoughts during conversations",
+        ],
       },
       {
-        title: "Sharper Comprehension Speed",
-        desc: "Quick listening and structured notes carry straight into academic writing.",
+        title: "Group Discussion & Career Ready",
+        points: [
+          "Direct advantage in college admissions, MUNs & placement GDs",
+          "Develops persuasive, balanced leadership voice early in life",
+        ],
       },
     ],
   },
 ];
 
-const creativeLabs = [
+const creativeDesignSections: PriorityProgramSection[] = [
   {
     id: "creative-writing",
     title: "Creative Writing",
-    tag: "Expression & Craft",
-    image: "/images/skill-thinking-collaboration.jpg",
-    alt: "Students collaborating in INPHA Creative Writing workshop",
-    summary:
-      "Imaginative storytelling, character building, expressive vocabulary, and draft clarity moving students past blank-page hesitation.",
-    highlights: ["Story & Character Building", "Expressive Vocabulary", "Student Reading & Polish"],
+    lead: "Many students write school essays only by memorizing fixed textbook paragraphs, leaving them blank before an original story, speech, or personal statement. Without real expressive practice, imagination gets trapped behind fear of grammar rules. We don't teach writing rules passively—our facilitators use live prompts so students draft, revise, and read original stories aloud on the spot.",
+    listTitle: "Our Solution — Live expressive writing, not copied essays",
+    points: [
+      {
+        label: "Live Prompt-to-Draft Workshops (Zero Rote Essays)",
+        detail: "Turning real-life visual and story prompts into original writing pieces inside every session.",
+      },
+      {
+        label: "Story, Character & Dialogue Building",
+        detail: "Hands-on techniques helping students invent relatable characters, scenes, and natural dialogue.",
+      },
+      {
+        label: "Expressive Everyday Vocabulary",
+        detail: "Replacing dull, repeated phrases with clear, vivid words that make every idea shine.",
+      },
+      {
+        label: "Clarity, Flow & Self-Editing Habits",
+        detail: "Practical editing steps students use to polish essays, journals, and school reports themselves.",
+      },
+      {
+        label: "Young Author Read-Aloud Showcase",
+        detail: "Encouraging feedback sessions where learners present finished pieces confidently aloud.",
+      },
+    ],
+    enquireSlug: "creative-writing",
+    enquireLabel: "Enquire for Creative Writing",
+    images: [
+      {
+        src: "/images/skill-thinking-collaboration.jpg",
+        alt: "Students collaborating on stories and creative drafts during INPHA Creative Writing lab",
+      },
+    ],
+    imageOnLeft: false,
+    bgClass: "bg-[#faf8f2] border-b border-[#e7e2d4]",
+    benefits: [
+      {
+        title: "For Students (Original Voice)",
+        points: [
+          "Writes original stories & essays comfortably without freezing on a blank page",
+          "Expresses personal thoughts clearly in journals, letters & speeches",
+          "Replaces fear of red-ink grammar marks with joyful curiosity",
+        ],
+      },
+      {
+        title: "For Schools & Languages",
+        points: [
+          "Noticeably richer vocabulary & essay structure in English exams",
+          "Higher student entries for school magazines, competitions & story clubs",
+        ],
+      },
+      {
+        title: "For Parents at Home",
+        points: [
+          "Children read, write & imagine more instead of scrolling short videos",
+          "Clearer written expression across homework & school assignments",
+        ],
+      },
+      {
+        title: "Statement & Career Edge",
+        points: [
+          "Early foundation for scholarship essays, SOPs & thoughtful writing",
+          "Develops clear storytelling useful across media, business & tech",
+        ],
+      },
+    ],
   },
   {
     id: "design-thinking",
     title: "Design Thinking",
-    tag: "Innovation & Making",
-    image: "/images/skill-design-prototyping.jpg",
-    alt: "Students creating hands-on prototypes in INPHA Design Thinking workshop",
-    summary:
-      "Human-centred creative problem solving—observing real user needs, brainstorming bold ideas, and building rapid paper/craft prototypes.",
-    highlights: ["Empathy & Observation", "Ideation Sprints", "Hands-On Prototyping"],
+    lead: "Today's learners often jump to copying a textbook answer before understanding who actually faces a problem or why it happens. Without hands-on design exposure, students struggle with open-ended innovation projects. We don't lecture innovation theory—our team runs live empathy sprints where students observe, brainstorm, build real prototypes, and test fixes on time by themselves.",
+    listTitle: "Our Solution — Live empathy sprints & prototyping",
+    points: [
+      {
+        label: "Live User Empathy & Observation (Not Just Theory)",
+        detail: "Students talk to peers, observe real daily campus gaps, and frame the right problem first.",
+      },
+      {
+        label: "Focused Ideation & Sketching Sprints",
+        detail: "Structured brainstorming rules helping quiet and outspoken learners generate bold ideas freely.",
+      },
+      {
+        label: "Hands-On Rapid Prototyping",
+        detail: "Building tangible paper, craft, or digital mockups live in teams to test ideas fast.",
+      },
+      {
+        label: "Real Peer Testing & Iteration",
+        detail: "Testing prototypes with classmates, spotting weak spots calmly, and improving on the spot.",
+      },
+      {
+        label: "Project Pitch & Team Ownership",
+        detail: "Presenting solved problems cleanly—explaining both user needs and why the solution works.",
+      },
+    ],
+    enquireSlug: "design-thinking",
+    enquireLabel: "Enquire for Design Thinking",
+    images: [
+      {
+        src: "/images/skill-design-thinking.jpg",
+        alt: "Indian school students collaborating on a cardboard prototype, ideation sketches, and sticky notes during INPHA Design Thinking sprint",
+        objectPos: "object-center",
+      },
+    ],
+    imageOnLeft: true,
+    bgClass: "bg-white border-b border-[#dbe7ef]",
+    benefits: [
+      {
+        title: "For Students (Builder Mindset)",
+        points: [
+          "Stops waiting to be told what to do—starts solving problems hands-on",
+          "Learns that mistakes during prototyping are fast clues, not failures",
+          "Builds real confidence turning rough ideas into testable models",
+        ],
+      },
+      {
+        title: "For Schools & Innovation Labs",
+        points: [
+          "Stronger original science-fair, ATL & inter-school innovation projects",
+          "High-energy collaborative teamwork across primary to senior grades",
+        ],
+      },
+      {
+        title: "For Parents at Home",
+        points: [
+          "Children approach everyday tasks constructively instead of complaining",
+          "Healthy creative hands-on making time away from passive screens",
+        ],
+      },
+      {
+        title: "Founder & Career Readiness",
+        points: [
+          "Introduces the exact innovation workflow used by modern engineering & product teams",
+          "Develops empathy-led leadership early in student life",
+        ],
+      },
+    ],
   },
   {
     id: "design-intelligence",
     title: "Design Intelligence",
-    tag: "Visual & Systems Thinking",
-    image: "/images/skill-design-prototyping.jpg",
-    alt: "Students exploring visual hierarchy and systems thinking in Design Intelligence lab",
-    summary:
-      "Building visual literacy, layout balance, and smart systems awareness across everyday spaces, books, products, and digital tools.",
-    highlights: ["Visual & Spatial Clarity", "Systems Mapping", "Everyday Design Audits"],
+    lead: "Students use books, classrooms, posters, and mobile apps every day without noticing why clean designs work effortlessly while cluttered ones confuse people. Without visual and systems literacy, school projects lose impact. We don't teach abstract art notes—we run live design audits where learners spot flaws and redesign smarter layouts hands-on.",
+    listTitle: "Our Solution — Live visual & systems intelligence",
+    points: [
+      {
+        label: "Live Everyday Design Audits (Not Abstract Art Theory)",
+        detail: "Analyzing real apps, classroom boards, signs, and objects to see what makes design easy to use.",
+      },
+      {
+        label: "Visual Hierarchy, Spacing & Clarity",
+        detail: "Practical layout habits teaching students how clean structure makes work immediately readable.",
+      },
+      {
+        label: "Systems & Experience Mapping",
+        detail: "Understanding how signage, rules, and steps connect inside real schools and digital tools.",
+      },
+      {
+        label: "Applied Redesign Challenges",
+        detail: "Timed sprints transforming confusing posters or slides into sharp, user-friendly layouts.",
+      },
+      {
+        label: "STEAM, Tech & Aesthetic Judgment",
+        detail: "Connecting creative observation with practical engineering, product design, and media.",
+      },
+    ],
+    enquireSlug: "design-intelligence",
+    enquireLabel: "Enquire for Design Intelligence",
+    images: [
+      {
+        src: "/images/skill-design-intelligence.jpg",
+        alt: "Indian school students reviewing visual hierarchy grids, wireframes, and color swatches with a mentor in INPHA Design Intelligence studio",
+        objectPos: "object-center",
+      },
+    ],
+    imageOnLeft: false,
+    bgClass: "bg-[#faf8f2] border-b border-[#e7e2d4]",
+    benefits: [
+      {
+        title: "For Students (Sharp Visual Sense)",
+        points: [
+          "Notices immediately why clean presentations, notebooks & apps feel easier to understand",
+          "Organizes charts, science boards & digital slides cleanly without clutter",
+          "Develops sharp observation of how human spaces and products work",
+        ],
+      },
+      {
+        title: "For Schools & STEAM Programs",
+        points: [
+          "Bridges science, technology & visual aesthetics into practical student output",
+          "Higher quality classroom boards, event posters & project displays",
+        ],
+      },
+      {
+        title: "For Parents at Home",
+        points: [
+          "Children organize study desks, notes & digital files with greater care",
+          "Guides artistic curiosity toward useful real-world creative careers",
+        ],
+      },
+      {
+        title: "Product, UI & Architecture Edge",
+        points: [
+          "Early spark for UI/UX, architecture, product design & creative tech fields",
+          "Sharpens visual thinking alongside technical and academic subjects",
+        ],
+      },
+    ],
   },
 ];
 
-const seasonalCamps = [
+function renderProgramSection(sec: PriorityProgramSection) {
+  return (
+    <section
+      key={sec.id}
+      id={sec.id}
+      className={`flex scroll-mt-20 flex-col justify-between px-[clamp(16px,3.5vw,40px)] pb-[clamp(32px,5svh,64px)] pt-[clamp(30px,5svh,60px)] lg:min-h-[calc(100svh-76px)] ${sec.bgClass}`}
+    >
+      <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col justify-between">
+        <div
+          className={`grid grid-cols-1 items-start gap-8 lg:gap-10 ${
+            sec.imageOnLeft
+              ? "lg:grid-cols-[0.84fr_1.16fr]"
+              : "lg:grid-cols-[1.16fr_0.84fr]"
+          }`}
+        >
+          <div className={sec.imageOnLeft ? "order-1 lg:order-2" : ""}>
+            <h2 className="mb-4 mt-0 font-serif text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]">
+              {sec.title}
+            </h2>
+
+            <p className="m-0 max-w-[680px] text-[clamp(14.5px,1.2vw,17px)] leading-[1.7] text-[#4a6583]">
+              {sec.lead}
+            </p>
+
+            <div className="mt-6">
+              <p className="m-0 text-xs font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
+                {sec.listTitle}
+              </p>
+              <ul className="mb-0 mt-3 list-none space-y-1 p-0 text-[15px] text-[#2a4a6b]">
+                {sec.points.map((pt) => (
+                  <li
+                    key={pt.label}
+                    className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]"
+                  >
+                    <span className="font-bold text-emerald-500">✓</span>
+                    <span>
+                      <strong className="font-semibold text-[#123c6d]">
+                        {pt.label}:
+                      </strong>{" "}
+                      {pt.detail}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              <Link
+                href={`/contact?service=${sec.enquireSlug}`}
+                className="inline-flex items-center gap-2 rounded-full bg-[#ffad13] px-6 py-3.5 text-xs font-bold text-[#143a66] shadow-[0_8px_18px_rgba(235,163,36,0.25)] transition hover:bg-[#ffc64f]"
+              >
+                <span>{sec.enquireLabel}</span>
+                <span aria-hidden="true">↗</span>
+              </Link>
+              <span className="text-xs font-semibold text-[#587391]">
+                Available On-Site &amp; Live Online
+              </span>
+            </div>
+          </div>
+
+          <div
+            className={`${
+              sec.imageOnLeft ? "order-2 lg:order-1" : ""
+            } flex flex-col gap-4 lg:mt-[clamp(64px,7svh,88px)]`}
+          >
+            <div
+              className={`grid grid-cols-1 gap-3.5 ${
+                sec.images.length >= 2 ? "sm:grid-cols-2 lg:grid-cols-1" : ""
+              }`}
+            >
+              {sec.images.map((img) => (
+                <div
+                  key={img.src}
+                  className={`relative w-full overflow-hidden rounded-[20px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)] ${
+                    sec.images.length >= 2
+                      ? "aspect-[16/9]"
+                      : "aspect-[3/2] max-h-[360px]"
+                  }`}
+                >
+                  <img
+                    src={img.src}
+                    alt={img.alt}
+                    loading="lazy"
+                    decoding="async"
+                    className={`h-full w-full object-cover ${img.objectPos || "object-center"}`}
+                  />
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-10 border-t border-[#dbe7ef] pt-8">
+          <p className="m-0 text-xs font-bold uppercase tracking-[0.14em] text-[#1d5a96]">
+            Key Benefits for Students, Schools &amp; Parents
+          </p>
+          <div className="mt-4 grid grid-cols-4 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
+            {sec.benefits.map((b) => (
+              <div key={b.title} className="border-l-2 border-[#ffad13] pl-4">
+                <h3 className="m-0 font-serif text-[18px] font-bold text-[#123c6d]">
+                  {b.title}
+                </h3>
+                <ul className="mb-0 mt-2.5 list-none space-y-1.5 p-0 text-[13px] leading-[1.55] text-[#4a6583]">
+                  {b.points.map((point) => (
+                    <li key={point} className="flex items-start gap-1.5">
+                      <span className="font-bold text-emerald-600">✓</span>
+                      <span>{point}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+const campSections: PriorityProgramSection[] = [
   {
     id: "summer-camp",
     title: "Summer Camp",
-    tag: "Screen-Free Holiday Growth",
-    image: "/images/camp-summer-cricket.jpg",
-    alt: "Students enjoying outdoor cricket and team sports at INPHA Summer Camp",
-    summary:
-      "Energetic multi-day summer break camps combining outdoor team sports, indoor chess, storytelling, creative projects, and parent showcases.",
-    highlights: [
-      "Outdoor sports & collaborative team games",
-      "Creative maker builds & storytelling circles",
-      "On-campus school camps & parent holiday batches",
+    lead: (
+      <>
+        During long summer breaks, days quickly slip into{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          mobile screens, low physical movement, and indoor isolation
+        </strong>
+        —leaving children shy in groups and unsure how to lead or collaborate safely.
+        INPHA runs{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          screen-free, mentor-supervised Summer Camps
+        </strong>{" "}
+        where kids build{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          Team Leadership, Team Collaboration, the Power of Group Effort &amp; Real
+          Confidence
+        </strong>{" "}
+        through{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          Hoop Tunnel Obstacle Courses, Agility Ladder Drills, Chess &amp; Creative Labs
+        </strong>
+        —while understanding{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          why safety matters in every activity
+        </strong>
+        .
+      </>
+    ),
+    listTitle: "What Students Learn — Games, Group Power & Activity Safety",
+    points: [
+      {
+        label: "Hoop Tunnel & Obstacle Course Challenges",
+        detail:
+          "Guided crawling, hoop-tunnel transitions, and balanced lawn courses building physical agility, focus, and turn-taking.",
+      },
+      {
+        label: "Agility Ladder Drills & Footwork Hopping",
+        detail:
+          "Speed-ladder hopping and lane relays under trained coaches to sharpen rhythm, reflex speed, and body coordination.",
+      },
+      {
+        label: "Team Leadership & Team Collaboration",
+        detail:
+          "Rotating team leaders coordinate strategy, cheer teammates across obstacles, and learn how shared collaboration beats solo effort.",
+      },
+      {
+        label: "The Power of Group Unity & Self-Confidence",
+        detail:
+          "Discovering how a supportive group lifts everyone up—helping even quiet learners step forward boldly in relays, chess, DIY builds, and skits.",
+      },
+      {
+        label: "Understanding Activity Safety & Buddy Care",
+        detail:
+          "Children learn why warm-ups, lane spacing, hydration, and looking out for teammates prevent injuries during energetic group play.",
+      },
+    ],
+    enquireSlug: "summer-camp",
+    enquireLabel: "Enquire for Summer Camp",
+    images: [
+      {
+        src: "/images/camp-hoop-obstacle.jpg",
+        alt: "Students crawling through yellow hoop tunnel obstacle course during supervised INPHA Summer Camp",
+        objectPos: "object-center",
+      },
+      {
+        src: "/images/camp-agility-ladder.jpg",
+        alt: "Students practicing agility ladder footwork drills with camp coaches supervising",
+        objectPos: "object-center",
+      },
+    ],
+    imageOnLeft: true,
+    bgClass: "border-b border-[#dbe7ef] bg-white",
+    benefits: [
+      {
+        title: "For Students (Leadership & Grit)",
+        points: [
+          "Practices taking initiative as a fair, encouraging team leader",
+          "Experiences the real power of group collaboration and shared wins",
+          "Gains visible physical and social confidence without stage or peer fear",
+        ],
+      },
+      {
+        title: "For Schools",
+        points: [
+          "Structured holiday camp turning school grounds into supervised teamwork zones",
+          "Trainer-led flow covering obstacle courses, agility ladders, chess & safety drills",
+          "Builds stronger student bonding across grades before the new academic term",
+        ],
+      },
+      {
+        title: "For Parents at Home",
+        points: [
+          "Replaces endless vacation screen time with healthy outdoor & group movement",
+          "Children collaborate better with siblings, classmates, and neighbors at home",
+          "Proudly showcases teamwork, confidence, and safety pledges at camp finale",
+        ],
+      },
+      {
+        title: "Group Power + Safety Outcome",
+        points: [
+          "Understands why warm-ups, safe spacing & hydration protect the whole team",
+          "Combines physical agility with calm group decision-making and patience",
+          "Learns to celebrate team effort and support friends who fall behind",
+        ],
+      },
     ],
   },
   {
     id: "winter-camp",
     title: "Winter Camp",
-    tag: "Active Winter Break Labs",
-    image: "/images/camp-winter-basketball.jpg",
-    alt: "Students playing outdoor basketball during INPHA Winter Camp",
-    summary:
-      "Focused 3-day to week-long winter camps blending brisk outdoor play, indoor mind-sports, communication games, and teamwork.",
-    highlights: [
-      "Thematic mini-projects & indoor chess challenges",
-      "Flexible winter break schedules for primary to senior grades",
-      "Confidence games ending with student presentations",
+    lead: (
+      <>
+        Short winter breaks often slip into{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          late blankets, indoor screen marathons, and pre-exam fatigue
+        </strong>
+        —leaving students stiff, unmotivated, and hesitant in peer groups when school
+        resumes. INPHA&apos;s{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          3-day to week-long Winter Camps
+        </strong>{" "}
+        energize cold-weather breaks with brisk outdoor team sports and warm indoor skill
+        halls—helping kids learn{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          Team Leadership, Group Collaboration, Power of Collective Effort &amp; Stage
+          Confidence
+        </strong>{" "}
+        while practicing{" "}
+        <strong className="font-semibold text-[#123c6d]">
+          proper winter warm-ups and activity safety habits
+        </strong>
+        .
+      </>
+    ),
+    listTitle: "Main Winter Camp Games, Group Power & Activity Safety",
+    points: [
+      {
+        label: "Group Basketball Passes, Court Relays & Agility Games",
+        detail:
+          "Synchronized ball pass-and-catch team challenges, cone sprints, and brisk court relays in winter tracksuits that warm muscles and sync group timing.",
+      },
+      {
+        label: "Indoor Chess Hall & Mind-Strategy Battles",
+        detail:
+          "Calm, structured chess pairings, team puzzle quests, and memory challenges inside warm school halls that build two-step strategic thinking.",
+      },
+      {
+        label: "Team Leadership & Power of Group Collaboration",
+        detail:
+          "Rotating team leaders organize tug-of-war anchors, relay batons, and mini innovation sprints—showing children how collective teamwork beats solo rushing.",
+      },
+      {
+        label: "Winter Stage Confidence, Extempore & Group Skits",
+        detail:
+          "Cheerful indoor storytelling circles, rapid 2-minute team talks, and group roleplays lifting pre-exam stress and vocal hesitation.",
+      },
+      {
+        label: "Cold-Weather Warm-Ups & Winter Activity Safety",
+        detail:
+          "Teaching why winter joint warm-ups, non-slip court shoes, safe spacing, and regular water breaks—even without heavy sweat—protect young bodies during play.",
+      },
+    ],
+    enquireSlug: "winter-camp",
+    enquireLabel: "Enquire for Winter Camp",
+    images: [
+      {
+        src: "/images/camp-winter-basketball.jpg",
+        alt: "School students in matching red winter tracksuits playing coordinated outdoor basketball throw-and-catch team drills",
+        objectPos: "object-[center_30%]",
+      },
+      {
+        src: "/images/camp-chess-indoor.jpg",
+        alt: "Students focused on indoor winter hall chess strategy tournament under coach supervision",
+        objectPos: "object-[center_25%]",
+      },
+    ],
+    imageOnLeft: false,
+    bgClass: "border-b border-[#e7e2d4] bg-[#faf8f2]",
+    benefits: [
+      {
+        title: "For Students (Active & Confident)",
+        points: [
+          "Beats winter sluggishness through upbeat court games and shared laughs",
+          "Steps up as a fair team leader while respecting and lifting teammates",
+          "Builds sharp chess concentration alongside expressive speaking confidence",
+        ],
+      },
+      {
+        title: "For Schools",
+        points: [
+          "Compact 3-to-7 day schedule fitting neatly inside winter holiday calendars",
+          "Balanced mix of sunny outdoor drills and warm indoor hall skill rounds",
+          "Boosts school spirit across primary, middle, and senior grades safely",
+        ],
+      },
+      {
+        title: "For Parents at Home",
+        points: [
+          "Replaces holiday screen bingeing with structured outdoor + indoor growth",
+          "Children keep healthy winter routines, posture, and pre-exam positivity",
+          "Noticeable team spirit and willingness to share at home with family",
+        ],
+      },
+      {
+        title: "Winter Safety + Team Outcome",
+        points: [
+          "Understands why proper warm-ups prevent muscle stiffness in cool weather",
+          "Practices court spacing, footwear checks, and hydration habits naturally",
+          "Experiences how group trust turns individual hesitation into bold action",
+        ],
+      },
     ],
   },
 ];
@@ -402,7 +959,7 @@ export default function StudentProgramsPage() {
               { href: "#specialized-workshops", label: "Safety & Awareness Workshops" },
               { href: "#critical-thinking", label: "Critical Thinking" },
               { href: "#debating-skills", label: "Debating Skills" },
-              { href: "#creative-labs", label: "Creative & Design Labs" },
+              { href: "#creative-writing", label: "Creative & Design Labs" },
               { href: "#summer-camp", label: "Summer & Winter Camps" },
               { href: "#annual-function-carnival", label: "Annual Function & Bootcamp" },
             ].map((item) => (
@@ -419,113 +976,7 @@ export default function StudentProgramsPage() {
       </section>
 
       {/* Top 4 Priority Alternating Full-Width Sections */}
-      {prioritySections.map((sec) => (
-        <section
-          key={sec.id}
-          id={sec.id}
-          className={`flex min-h-[calc(100svh-76px)] scroll-mt-20 flex-col justify-between px-[clamp(16px,3.5vw,40px)] pb-[clamp(40px,6svh,72px)] pt-[clamp(38px,6svh,68px)] ${sec.bgClass}`}
-        >
-          <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col justify-between">
-            <div
-              className={`grid grid-cols-1 items-start gap-8 lg:gap-10 ${
-                sec.imageOnLeft
-                  ? "lg:grid-cols-[0.88fr_1.12fr]"
-                  : "lg:grid-cols-[1.12fr_0.88fr]"
-              }`}
-            >
-              <div className={sec.imageOnLeft ? "order-1 lg:order-2" : ""}>
-                <h2 className="mb-4 mt-0 font-serif text-[clamp(28px,3.6vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]">
-                  {sec.title}
-                </h2>
-
-                <p className="m-0 max-w-[680px] text-[clamp(14.5px,1.2vw,17px)] leading-[1.7] text-[#4a6583]">
-                  {sec.lead}
-                </p>
-
-                <div className="mt-6">
-                  <p className="m-0 text-xs font-bold uppercase tracking-[0.12em] text-[#1d5a96]">
-                    {sec.listTitle}
-                  </p>
-                  <ul className="mb-0 mt-3 list-none space-y-1 p-0 text-[15px] text-[#2a4a6b]">
-                    {sec.points.map((pt) => (
-                      <li
-                        key={pt.label}
-                        className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]"
-                      >
-                        <span className="font-bold text-emerald-500">✓</span>
-                        <span>
-                          <strong className="font-semibold text-[#123c6d]">
-                            {pt.label}:
-                          </strong>{" "}
-                          {pt.detail}
-                        </span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="mt-6 flex flex-wrap items-center gap-4">
-                  <Link
-                    href={`/contact?service=${sec.enquireSlug}`}
-                    className="inline-flex items-center gap-2 rounded-full bg-[#ffad13] px-6 py-3.5 text-xs font-bold text-[#143a66] shadow-[0_8px_18px_rgba(235,163,36,0.25)] transition hover:bg-[#ffc64f]"
-                  >
-                    <span>{sec.enquireLabel}</span>
-                    <span aria-hidden="true">↗</span>
-                  </Link>
-                  <span className="text-xs font-semibold text-[#587391]">
-                    Available On-Site &amp; Live Online
-                  </span>
-                </div>
-              </div>
-
-              <div
-                className={`${
-                  sec.imageOnLeft ? "order-2 lg:order-1" : ""
-                } grid grid-cols-1 gap-4 lg:mt-[84px] ${
-                  sec.images.length >= 2 ? "sm:grid-cols-2 lg:grid-cols-1" : ""
-                }`}
-              >
-                {sec.images.map((img) => (
-                  <div
-                    key={img.src}
-                    className={`relative overflow-hidden rounded-[22px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)] ${
-                      sec.images.length >= 2
-                        ? "h-[200px] sm:h-[215px]"
-                        : "h-[280px] sm:h-[360px] lg:h-[430px]"
-                    }`}
-                  >
-                    <img
-                      src={img.src}
-                      alt={img.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="mt-10 border-t border-[#dbe7ef] pt-8">
-              <p className="m-0 text-xs font-bold uppercase tracking-[0.14em] text-[#1d5a96]">
-                Key Benefits for Students, Schools &amp; Parents
-              </p>
-              <div className="mt-4 grid grid-cols-4 gap-5 max-lg:grid-cols-2 max-sm:grid-cols-1">
-                {sec.benefits.map((b) => (
-                  <div key={b.title} className="border-l-2 border-[#ffad13] pl-4">
-                    <h3 className="m-0 font-serif text-[18px] font-bold text-[#123c6d]">
-                      {b.title}
-                    </h3>
-                    <p className="mb-0 mt-1.5 text-[13.5px] leading-[1.6] text-[#4a6583]">
-                      {b.desc}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
-      ))}
+      {prioritySections.map(renderProgramSection)}
 
       {/* Chapter Banner: Camps, Creative Labs & School Annual Function Carnival */}
       <section className="scroll-mt-20 border-b border-[#0f3460] bg-[radial-gradient(circle_at_88%_45%,rgba(255,173,19,0.22),transparent_48%),linear-gradient(135deg,#123c6d_0%,#154680_55%,#0e325c_100%)] px-[clamp(16px,3.5vw,40px)] py-[clamp(38px,5.5svh,64px)] text-white">
@@ -547,16 +998,34 @@ export default function StudentProgramsPage() {
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
               <Link
-                href="#creative-labs"
+                href="#creative-writing"
                 className="rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20"
               >
-                Creative &amp; Design Labs
+                Creative Writing
+              </Link>
+              <Link
+                href="#design-thinking"
+                className="rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20"
+              >
+                Design Thinking
+              </Link>
+              <Link
+                href="#design-intelligence"
+                className="rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20"
+              >
+                Design Intelligence
               </Link>
               <Link
                 href="#summer-camp"
                 className="rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20"
               >
-                Summer &amp; Winter Camps
+                Summer Camp
+              </Link>
+              <Link
+                href="#winter-camp"
+                className="rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold text-white transition hover:bg-white/20"
+              >
+                Winter Camp
               </Link>
               <Link
                 href="#annual-function-carnival"
@@ -577,161 +1046,21 @@ export default function StudentProgramsPage() {
         </div>
       </section>
 
-      {/* Part 2 - Section A: Creative Writing, Design Thinking & Design Intelligence (Warm Ivory) */}
-      <section
-        id="creative-labs"
-        className="scroll-mt-20 border-b border-[#e7e2d4] bg-[#faf8f2] px-[clamp(16px,3.5vw,40px)] py-14 sm:py-16"
-      >
-        <div className="mx-auto max-w-[1360px]">
-          <div className="mb-8 max-w-[760px]">
-            <h2 className="mb-2 mt-0 font-serif text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.08] text-[#123c6d]">
-              Creative Writing, Design Thinking &amp; Design Intelligence
-            </h2>
-            <p className="m-0 text-[15.5px] leading-[1.7] text-[#4a6583]">
-              Practical creative expression and hands-on maker labs turning raw ideas
-              into clear writing, prototypes, and smart design observation.
-            </p>
-          </div>
+      {/* Part 2 - Detailed Full-Width Sections: Creative Writing, Design Thinking & Design Intelligence */}
+      {creativeDesignSections.map(renderProgramSection)}
 
-          <div className="grid grid-cols-3 gap-6 max-lg:grid-cols-2 max-sm:grid-cols-1">
-            {creativeLabs.map((lab) => (
-              <article
-                id={lab.id}
-                key={lab.id}
-                className="group flex scroll-mt-24 flex-col justify-between overflow-hidden rounded-[22px] border border-[#dce8f3] bg-white shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(32,82,125,0.12)]"
-              >
-                <div>
-                  <div className="relative h-48 overflow-hidden bg-[#eaf3fb]">
-                    <img
-                      src={lab.image}
-                      alt={lab.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                    />
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b2649]/65 via-transparent to-transparent"
-                    />
-                    <span className="absolute bottom-3 left-4 rounded-full bg-white/95 px-3 py-0.5 text-[10.5px] font-bold uppercase tracking-[0.1em] text-[#123c6d]">
-                      {lab.tag}
-                    </span>
-                  </div>
+      {/* Part 2 - Detailed Full-Width Sections: Summer Camp & Winter Camp */}
+      {campSections.map(renderProgramSection)}
 
-                  <div className="p-5 sm:p-6">
-                    <h3 className="m-0 font-serif text-[22px] font-bold text-[#123c6d]">
-                      {lab.title}
-                    </h3>
-                    <p className="mb-0 mt-2 text-[14px] leading-[1.65] text-[#4a6583]">
-                      {lab.summary}
-                    </p>
-                    <ul className="mb-0 mt-4 list-none space-y-1.5 rounded-2xl border border-[#eaf1f7] bg-[#f7fbff] p-3.5 text-[13px] text-[#2a4a6b]">
-                      {lab.highlights.map((h) => (
-                        <li key={h} className="flex items-start gap-2">
-                          <span className="font-bold text-emerald-500">✓</span>
-                          <span>{h}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-end border-t border-[#eaf1f7] bg-[#fbfdff] px-5 py-3.5">
-                  <Link
-                    href={`/contact?service=${lab.id}`}
-                    className="inline-flex items-center gap-1 rounded-full bg-[#ffad13] px-4 py-1.5 text-xs font-bold text-[#143a66] transition hover:bg-[#ffc64f]"
-                  >
-                    <span>Enquire</span>
-                    <span aria-hidden="true">↗</span>
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Part 2 - Section B: Summer & Winter Camps (Crisp White) */}
-      <section className="border-b border-[#dbe7ef] bg-white px-[clamp(16px,3.5vw,40px)] py-14 sm:py-16">
-        <div className="mx-auto max-w-[1360px]">
-          <div className="mb-8 max-w-[760px]">
-            <h2 className="mb-2 mt-0 font-serif text-[clamp(28px,3.4vw,42px)] font-bold leading-[1.08] text-[#123c6d]">
-              Summer &amp; Winter Camps
-            </h2>
-            <p className="m-0 text-[15.5px] leading-[1.7] text-[#4a6583]">
-              Screen-free seasonal holiday programs blending outdoor team sports, indoor
-              chess, storytelling, and hands-on group builds for schools and families.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-2 gap-6 max-md:grid-cols-1">
-            {seasonalCamps.map((camp) => (
-              <article
-                id={camp.id}
-                key={camp.id}
-                className="group flex scroll-mt-24 flex-col justify-between overflow-hidden rounded-[22px] border border-[#dce8f3] bg-white shadow-[0_10px_28px_rgba(32,82,125,0.06)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_40px_rgba(32,82,125,0.12)]"
-              >
-                <div>
-                  <div className="relative h-56 overflow-hidden bg-[#eaf3fb]">
-                    <img
-                      src={camp.image}
-                      alt={camp.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04]"
-                    />
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0b2649]/65 via-transparent to-transparent"
-                    />
-                    <span className="absolute bottom-3.5 left-4 rounded-full bg-white/95 px-3 py-0.5 text-[10.5px] font-bold uppercase tracking-[0.1em] text-[#123c6d]">
-                      {camp.tag}
-                    </span>
-                  </div>
-
-                  <div className="p-6">
-                    <h3 className="m-0 font-serif text-[24px] font-bold text-[#123c6d]">
-                      {camp.title}
-                    </h3>
-                    <p className="mb-0 mt-2.5 text-[14.5px] leading-[1.68] text-[#4a6583]">
-                      {camp.summary}
-                    </p>
-                    <ul className="mb-0 mt-4 list-none space-y-2 rounded-2xl border border-[#eaf1f7] bg-[#f7fbff] p-4 text-[13.5px] text-[#2a4a6b]">
-                      {camp.highlights.map((pt) => (
-                        <li key={pt} className="flex items-start gap-2">
-                          <span className="font-bold text-emerald-500">✓</span>
-                          <span>{pt}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-
-                <div className="flex items-center justify-between border-t border-[#eaf1f7] bg-[#fbfdff] px-6 py-4 text-xs font-bold">
-                  <span className="text-[#587391]">Schools (B2B) &amp; Families (B2C)</span>
-                  <Link
-                    href={`/contact?service=${camp.id}`}
-                    className="inline-flex items-center gap-1 rounded-full bg-[#ffad13] px-4 py-2 text-[#143a66] transition hover:bg-[#ffc64f]"
-                  >
-                    <span>Enquire for {camp.title}</span>
-                    <span aria-hidden="true">↗</span>
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Part 2 - Section C: NEW School Annual Function, Safe Fun Fair & Activity Bootcamp (Warm Ivory) */}
+      {/* Part 2 - Section C: NEW School Annual Function, Safe Fun Fair & Activity Bootcamp (Crisp White) */}
       <section
         id="annual-function-carnival"
-        className="flex min-h-[calc(100svh-76px)] scroll-mt-20 flex-col justify-between border-b border-[#e7e2d4] bg-[#faf8f2] px-[clamp(16px,3.5vw,40px)] pb-[clamp(40px,6svh,72px)] pt-[clamp(38px,6svh,68px)]"
+        className="flex scroll-mt-20 flex-col justify-between border-b border-[#dbe7ef] bg-white px-[clamp(16px,3.5vw,40px)] pb-[clamp(32px,5svh,64px)] pt-[clamp(30px,5svh,60px)] lg:min-h-[calc(100svh-76px)]"
       >
         <div className="mx-auto flex w-full max-w-[1360px] flex-1 flex-col justify-between">
-          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-10">
+          <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[1.16fr_0.84fr] lg:gap-10">
             <div>
-              <h2 className="mb-4 mt-0 font-serif text-[clamp(28px,3.6vw,46px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]">
+              <h2 className="mb-4 mt-0 font-serif text-[clamp(28px,3.6vw,44px)] font-bold leading-[1.08] tracking-[-0.025em] text-[#123c6d]">
                 School Annual Function, Safe Fun Fair &amp; Bootcamp
               </h2>
 
@@ -754,7 +1083,7 @@ export default function StudentProgramsPage() {
                   What is included (Activity + Safety + Refreshments)
                 </p>
                 <ul className="mb-0 mt-3 list-none space-y-1 p-0 text-[15px] text-[#2a4a6b]">
-                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-white">
+                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]">
                     <span className="font-bold text-emerald-500">✓</span>
                     <span>
                       <strong className="font-semibold text-[#123c6d]">
@@ -764,7 +1093,7 @@ export default function StudentProgramsPage() {
                       guided activity zones where fun meets safe habits.
                     </span>
                   </li>
-                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-white">
+                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]">
                     <span className="font-bold text-emerald-500">✓</span>
                     <span>
                       <strong className="font-semibold text-[#123c6d]">
@@ -774,7 +1103,7 @@ export default function StudentProgramsPage() {
                       camp challenges for primary to senior students.
                     </span>
                   </li>
-                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-white">
+                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]">
                     <span className="font-bold text-emerald-500">✓</span>
                     <span>
                       <strong className="font-semibold text-[#123c6d]">
@@ -784,7 +1113,7 @@ export default function StudentProgramsPage() {
                       inclusive stage entertainment kids love.
                     </span>
                   </li>
-                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-white">
+                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]">
                     <span className="font-bold text-emerald-500">✓</span>
                     <span>
                       <strong className="font-semibold text-[#123c6d]">
@@ -794,7 +1123,7 @@ export default function StudentProgramsPage() {
                       healthy food choices, and kid-safe quick snacks served cleanly.
                     </span>
                   </li>
-                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-white">
+                  <li className="-mx-2.5 flex items-start gap-2.5 rounded-xl px-2.5 py-1.5 transition-colors hover:bg-[#f7fbff]">
                     <span className="font-bold text-emerald-500">✓</span>
                     <span>
                       <strong className="font-semibold text-[#123c6d]">
@@ -821,23 +1150,23 @@ export default function StudentProgramsPage() {
               </div>
             </div>
 
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-[84px] lg:grid-cols-1">
-              <div className="relative h-[200px] overflow-hidden rounded-[22px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)] sm:h-[215px]">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:mt-[clamp(64px,7svh,88px)] lg:grid-cols-1">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[20px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)]">
                 <img
                   src="/images/camp-chess-indoor.jpg"
                   alt="Students enjoying organized indoor camp games and group activities at INPHA event"
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
-              <div className="relative h-[200px] overflow-hidden rounded-[22px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)] sm:h-[215px]">
+              <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[20px] border border-[#dce8f3] bg-[#eaf3fb] shadow-[0_12px_28px_rgba(18,60,109,0.08)]">
                 <img
                   src="/images/campus-playground-setup.jpg"
                   alt="Open school campus grounds set up for safe student activities and annual celebration"
                   loading="lazy"
                   decoding="async"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover object-center"
                 />
               </div>
             </div>
@@ -880,17 +1209,17 @@ export default function StudentProgramsPage() {
         </div>
       </section>
 
-      {/* FAQs (Crisp White) */}
-      <section className="border-t border-[#dbe7ef] bg-white px-[clamp(16px,3.5vw,40px)] py-12 sm:py-14">
+      {/* FAQs (Warm Ivory) */}
+      <section className="border-t border-[#e7e2d4] bg-[#faf8f2] px-[clamp(16px,3.5vw,40px)] py-12 sm:py-14">
         <div className="mx-auto max-w-[1360px]">
           <h2 className="mb-6 mt-0 font-serif text-[clamp(24px,3vw,34px)] font-bold text-[#123c6d]">
             Frequently asked questions about Student Programs &amp; Campus Fests
           </h2>
-          <div className="border-t border-[#dbe7ef]">
+          <div className="border-t border-[#e7e2d4]">
             {allFaqs.map((faq) => (
               <details
                 key={faq.question}
-                className="border-b border-[#dbe7ef] px-1 py-4"
+                className="border-b border-[#e7e2d4] px-1 py-4"
               >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-bold text-[#183f6d]">
                   <span>{faq.question}</span>

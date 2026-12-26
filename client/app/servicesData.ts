@@ -312,10 +312,10 @@ export const servicesCatalog: ServiceItem[] = [
     parentHubHref: "/student",
     parentHubLabel: "Student Programs",
     shortDescription:
-      "Engaging summer camp programs for children blending creativity, hands-on projects, teamwork, communication and fun.",
-    seoTitle: "Summer Camp Programs for Students & Schools",
+      "Screen-free summer camps combining hoop obstacle courses, agility ladder drills, team leadership, chess, DIY creative labs and activity safety.",
+    seoTitle: "Summer Camp Programs With Activity Safety & Leadership for Kids & Schools",
     seoDescription:
-      "Explore INPHA Summer Camp programs for children and schools—creative workshops, collaborative activities, communication games and hands-on learning.",
+      "Explore INPHA Summer Camp for children and schools—hoop obstacle courses, agility ladder drills, team leadership, group collaboration, chess and activity safety.",
     heroHeadline: "Summer camps where curiosity, creativity and confidence grow.",
     heroIntro:
       "INPHA Summer Camps give students a joyful, structured break from screens and rote routines through hands-on activities, collaborative projects and creative expression.",
@@ -380,7 +380,7 @@ export const servicesCatalog: ServiceItem[] = [
       {
         question: "What kind of activities are included in the summer camp?",
         answer:
-          "Activities combine creative workshops, team challenges, communication games, storytelling and hands-on group projects rather than passive screen time.",
+          "Activities combine supervised Hoop Tunnel obstacle courses, Agility Ladder footwork drills, team leadership & group collaboration challenges, indoor chess, DIY maker crafts, storytelling skits, and practical safety habits rather than passive screen time.",
       },
     ],
   },
@@ -393,10 +393,10 @@ export const servicesCatalog: ServiceItem[] = [
     parentHubHref: "/student",
     parentHubLabel: "Student Programs",
     shortDescription:
-      "Focused winter camp experiences for students featuring creative labs, life-skills sessions, collaboration and experiential learning.",
-    seoTitle: "Winter Camp Programs & Holiday Workshops for Students",
+      "Focused 3-to-7 day winter camps blending basketball court relays, indoor chess tournaments, team leadership, stage skits and winter warm-up safety.",
+    seoTitle: "Winter Camp Programs, Sports & Chess Workshops for Students",
     seoDescription:
-      "INPHA Winter Camp offers structured student workshops, creative labs, communication activities and team-building experiences during winter break.",
+      "INPHA Winter Camp offers 3-to-7 day school & holiday batches with outdoor basketball drills, indoor chess halls, team leadership, confidence skits and winter safety.",
     heroHeadline: "Winter camps built for hands-on discovery and active learning.",
     heroIntro:
       "Our Winter Camp programs turn winter breaks into inspiring multi-day learning experiences where students explore creative thinking, teamwork and practical skills together.",

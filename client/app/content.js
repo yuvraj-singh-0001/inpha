@@ -1,7 +1,7 @@
 export const pages = {
   home: {
-    title: "School Support, Summer Camps, App & Web Development",
-    description: "School policy development, teacher training, campus setup, student summer & winter camps, plus custom app, website & creative design. Book a free consultation.",
+    title: "School Support, Summer & Winter Camps, App & Web Development",
+    description: "INPHA delivers school policy development, teacher training, campus setup, activity-with-safety summer & winter camps, skill labs, custom apps, websites & branding.",
     sections: [
       ["School Care", "Practical support for schools, teachers and learning environments."],
       ["Student Programs", "Purposeful summer camps, winter camps and workshops for students."],
@@ -20,12 +20,12 @@ export const pages = {
   },
   school: {
     title: "School Policy Development, Teacher Training & Campus Setup",
-    description: "INPHA helps schools with practical school policy development, teacher training workshops, classroom campus setup, student safety sessions, camps & skill labs.",
+    description: "Trusted school partner in India for school policy development, interactive teacher training, classroom campus setup, safety drills, holiday camps & skill labs.",
     sections: [["Policy development", "Build clear and practical school policies."], ["Teacher training", "Support teachers with focused training and workshops."], ["Campus & environment", "Create environments where children can learn comfortably."]],
   },
   student: {
-    title: "Public Speaking, Workshops, Critical Thinking, Debate & Camps",
-    description: "Student programs for schools, colleges & families: Public Speaking, Safety & Awareness Workshops, Critical Thinking, Debating Skills, Holiday Camps & Annual Function Bootcamps.",
+    title: "Public Speaking, Safety Workshops, Debate, Summer & Winter Camps",
+    description: "On-site & online student programs: Public Speaking, First Aid & Digital Safety Workshops, Critical Thinking, Debate, Design Labs, Summer & Winter Camps & School Fests.",
     sections: [["Explore", "Hands-on camps and workshops for curiosity and confidence."], ["Create", "Creative writing, design thinking and design intelligence labs."], ["Communicate", "Public speaking, critical thinking and debating skills."]],
   },
   tech: {

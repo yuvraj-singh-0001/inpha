@@ -1,0 +1,43 @@
+# INPHA — Empower · Innovate · Elevate
+> Official AI & Search Directory for INPHA (https://inpha.in)
+
+INPHA is an integrated Indian education support, student skill development, holiday camp, and digital technology & branding partner. INPHA serves schools, colleges, parents, individual students, startups, and growing businesses across India—both on-site at campuses and live online.
+
+## Core Divisions & Services
+
+### 1. School Care — Institutional Support for Schools (B2B)
+URL: https://inpha.in/school
+- **School Policy Development** (`/school#school-policy-development`): Plain-language school handbooks covering child safeguarding, anti-bullying frameworks, academic standards, staff expectations, and parent guides.
+- **Teacher Training Workshops** (`/school#teacher-training`): Practical faculty workshops on activity-based pedagogy, classroom communication, empathetic discipline, and beyond-textbook student engagement.
+- **School Campus & Environment Setup** (`/school#campus-environment-setup`): Classroom layout planning, activity corners, reading zones, values/safety signage, and welcoming learning environments (on-site or online consultation).
+- **Beyond-Syllabus Visibility & Partner Program**: Helping principals and trustees show parents real-life growth beyond textbook completion without disrupting daily school timetables.
+
+### 2. Student Programs, Holiday Camps & School Annual Fests (B2B & B2C)
+URL: https://inpha.in/student
+- **Public Speaking** (`/student#public-speaking`): Live podium confidence, speech structuring, vocal clarity, body language, and stage-fear elimination for assemblies, interviews, and competitions.
+- **Specialized Safety & Awareness Workshops** (`/student#specialized-workshops`): Live hands-on practical demonstrations (not passive lectures) covering First Aid & CPR, Fire Safety drills, Digital & Cyber Safety, and Mental Well-Being where students solve real-life problems on the spot.
+- **Critical Thinking** (`/student#critical-thinking`): First-principles reasoning, separating facts from peer pressure/rumors, trade-off decisions, and unseen problem analysis.
+- **Debating Skills** (`/student#debating-skills`): Structured parliamentary/group debate rules, evidence-backed arguments, respectful rebuttals, and calm stage speaking.
+- **Creative Writing** (`/student#creative-writing`): Live story crafting, descriptive observation, essay structure, and articulate expression beyond memorized templates.
+- **Design Thinking** (`/student#design-thinking`): Live empathy sprints, ideation sketches, physical cardboard/paper prototyping, and peer iteration.
+- **Design Intelligence** (`/student#design-intelligence`): Live layout audits, visual hierarchy, alignment spacing, color contrast, and systems literacy for charts, apps, and spaces.
+- **Summer Camp (Activity + Safety + Leadership)** (`/student#summer-camp`): Screen-free summer break camps featuring Hoop Tunnel Obstacle Courses, Agility Ladder footwork drills, team sports, indoor chess, Team Leadership, Group Collaboration, Power of Group Unity, Confidence building, and Activity Safety education.
+- **Winter Camp (Games, Chess, Leadership & Warm-up Safety)** (`/student#winter-camp`): Compact 3-to-7 day winter camps blending basketball team passes, court relays, indoor chess tournaments, team leadership sprints, winter stage skits, and cold-weather warm-up safety.
+- **School Annual Function, Safe Fun Fair & Activity Bootcamp** (`/student#annual-function-carnival`): Complete campus fest & annual day setup combining activity-with-safety stalls, mini bootcamps, family-friendly DJ/stage activities, and hygienic fresh juice, cold coffee & snack counters.
+
+### 3. Tech & Creative Solutions — Apps, Websites, Video, Design & Social Media (B2B & B2C)
+URL: https://inpha.in/tech
+- **Custom App & Responsive Website Development** (`/appweb`): Custom Android & iOS mobile apps, fast SEO-ready responsive websites, school portals, and business web platforms.
+- **Creative Studio — Video Editing, Graphic & Logo Design** (`/creative`): Event and promo reels, school brochures, admission posters, social graphics, and complete logo/brand identity systems.
+- **Social Media Templates & Campaign Management** (`/social`): Branded social templates, content calendars, page management, and school admission / business lead campaigns.
+
+## Key Navigation URLs
+- Home: https://inpha.in/
+- All Services Directory: https://inpha.in/services
+- School Care Hub: https://inpha.in/school
+- Student Programs Hub: https://inpha.in/student
+- Tech & Creative Hub: https://inpha.in/tech
+- Blog & Practical Guides: https://inpha.in/blog
+- Why Choose INPHA: https://inpha.in/why-choose-us
+- About INPHA: https://inpha.in/about
+- Free Consultation & Enquiry: https://inpha.in/contact
