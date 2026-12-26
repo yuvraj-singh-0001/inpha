@@ -23,6 +23,9 @@ const labelStyle = "mb-1.5 block text-xs font-bold tracking-[0.04em] text-[#284b
 
 function resolveDefaultServiceTitle(defaultService?: string): string {
   if (!defaultService) return "";
+  if (defaultService === "annual-function-carnival") {
+    return "School Annual Function, Fun Fair & Bootcamp";
+  }
   const bySlug = getServiceBySlug(defaultService);
   if (bySlug) return bySlug.title;
   return defaultService;
@@ -30,6 +33,7 @@ function resolveDefaultServiceTitle(defaultService?: string): string {
 
 function resolveDefaultAudience(defaultService?: string): string {
   if (!defaultService) return "School / Institution";
+  if (defaultService === "annual-function-carnival") return "School / Institution";
   const bySlug = getServiceBySlug(defaultService);
   if (!bySlug) return "Business / Startup";
   if (bySlug.parentHubHref === "/school") return "School / Institution";
@@ -245,6 +249,9 @@ export default function EnquiryForm({
                   {item.number}. {item.title}
                 </option>
               ))}
+              <option value="School Annual Function, Fun Fair & Bootcamp">
+                Annual Function, Safe Fun Fair &amp; Bootcamp
+              </option>
             </optgroup>
             <optgroup label="Student Skill Labs (B2B & B2C)">
               {studentSkillServices.map((item) => (

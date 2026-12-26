@@ -19,13 +19,13 @@ export const pages = {
     sections: [["School & Student", "Policy development, teacher training, campus setup, summer & winter camps, and specialized workshops."], ["Tech & Creative", "App development, web development, video editing, graphic design, logo design and social media campaign management."]],
   },
   school: {
-    title: "School Policy, Teacher Training & Campus Setup",
-    description: "Institutional school support services: practical school policy development, interactive teacher training workshops and classroom campus setup, on-site & online.",
+    title: "School Policy Development, Teacher Training & Campus Setup",
+    description: "INPHA helps schools with practical school policy development, teacher training workshops, classroom campus setup, student safety sessions, camps & skill labs.",
     sections: [["Policy development", "Build clear and practical school policies."], ["Teacher training", "Support teachers with focused training and workshops."], ["Campus & environment", "Create environments where children can learn comfortably."]],
   },
   student: {
-    title: "Summer & Winter Camps, Speaking & Skill Labs",
-    description: "Student summer camps, winter camps, safety workshops, public speaking, creative writing, critical & design thinking and debating classes for schools & students.",
+    title: "Public Speaking, Workshops, Critical Thinking, Debate & Camps",
+    description: "Student programs for schools, colleges & families: Public Speaking, Safety & Awareness Workshops, Critical Thinking, Debating Skills, Holiday Camps & Annual Function Bootcamps.",
     sections: [["Explore", "Hands-on camps and workshops for curiosity and confidence."], ["Create", "Creative writing, design thinking and design intelligence labs."], ["Communicate", "Public speaking, critical thinking and debating skills."]],
   },
   tech: {
